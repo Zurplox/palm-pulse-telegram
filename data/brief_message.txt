@@ -1,36 +1,37 @@
-📰 *BRIEF PAGI* — 28 Nov 2026
+📰 *BRIEF PAGI* — 29 Nov 2026
 
 🧠 *Ringkasan:*
-**Keputusan Operasional Kebun Hari Ini:**
-• **Pemupukan:** Tunda pemupukan akibat curah hujan sedang (35,8 mm, peluang 98%) yang diprakirakan berlanjut hingga 1 Desember (8–14,1 mm).
-• **Pengangkutan:** Waspadai kendala jalur angkut akibat kondisi banjir agak tinggi dengan debit air yang terus naik (1.212,4 m³/s).
-• **Panen & Penjualan:** Cermati penurunan harga TBS Riau (Plasma turun Rp62 ke Rp3.675/kg; Swadaya Rp3.527/kg) seiring berulangnya status *withdraw* (WD) pada lelang CPO KPBN Inacom.
+**Keputusan Kebun Hari Ini:**
+• **Harga TBS Riau:** Plasma Rp3.675/kg, Swadaya Rp3.527/kg.
+• **Pemupukan:** Tunda pemupukan karena hujan (15,1 mm hari ini, diprakirakan 22,3 mm besok).
+• **Panen & Angkut:** Siapkan mitigasi jalur angkut panen akibat status **Banjir Tinggi** (debit 1.639,6 m³/s, tren naik).
+• **Kemitraan Plasma:** Pantau skema kemitraan baru guna menjaga hak ekonomi dan mencegah alih kepemilikan lahan.
 
-**Sentimen Pasar:**
-Bursa saham global menguat (VOO +1,79%, QQQ +0,92%) dan CPO Bursa Malaysia membaik, meski lelang domestik Inacom masih WD dan USD/IDR berada di Rp18.295.
+**Sentimen Pasar:** 
+Bursa global menguat (VOO +1,79%, VEU +2,08%), namun CPO futures berpotensi *bearish* pekan depan walau harga diproyeksikan bertahan di atas RM4.100/ton pada Desember.
 
-🌴 *Harga TBS Riau (2026-11-20 s/d 2026-11-26)*
-  Plasma: Rp3.675/kg (turun Rp62)
+🌴 *Harga TBS Riau (2026-11-25 s/d 2026-12-01)*
+  Plasma: Rp3.675/kg
   Swadaya: Rp3.527/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Lelang CPO domestik di KPBN Inacom berulang kali berakhir withdraw (WD) pada akhir November 2026, sementara harga penetapan TBS bagi petani plasma di daerah seperti Jambi tercatat mengalami penurunan.
-• Tata kelola kemitraan dan perlindungan petani sawit menjadi sorotan utama Kementerian Pertanian, GAPKI, dan akademisi untuk membenahi masalah jual beli kavling kebun informal serta mempercepat peremajaan kebun.
-• Di pasar global, pergerakan minyak sawit di Bursa Malaysia berfluktuasi di tengah persaingan ketat minyak nabati setelah impor minyak kedelai India mencetak rekor baru, dibarengi kekhawatiran atas semakin beratnya standar keberlanjutan global bagi petani.
-• Kementerian Pertanian menekankan bahwa kemitraan perkebunan sawit memerlukan pengawasan ketat serta komitmen peremajaan tanaman, bukan hanya perjanjian di atas kertas.
+• Ekspor minyak sawit mentah (CPO) global diperkirakan berpotensi turun hingga 3 juta ton pada 2027 akibat peningkatan konsumsi domestik Indonesia.
+• Harga CPO diproyeksikan mampu bertahan di atas level RM4.100 per ton pada Desember, didukung oleh daya saing harga dan risiko pasokan jangka panjang.
+• Isu perbaikan kemitraan antara perusahaan dan petani plasma serta perlindungan hak ekonomi pekebun menjadi fokus utama di Indonesia guna mencegah alih kepemilikan lahan.
+• Kepatuhan terhadap aturan deforestasi Uni Eropa (EUDR) masih menjadi tantangan mendasar bagi pekebun swadaya dalam mengakses pasar global.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 35.8 mm (peluang 98%), 24.5–28.1°C
-  Angin Barat 10 km/jam (hembusan 18.4)
+  Hujan lokal sedang, hujan 15.1 mm (peluang 92%), 24.2–30.8°C
+  Angin Barat Daya 10.2 km/jam (hembusan 27)
   Prakiraan:
-  2026-11-29: 14.1 mm, 93%
-  2026-11-30: 13.8 mm, 75%
-  2026-12-01: 8 mm, 96%
+  2026-11-30: 22.3 mm, 93%
+  2026-12-01: 11.9 mm, 94%
+  2026-12-02: 2.8 mm, 83%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Agak tinggi (debit 1212.4 m3/s, naik)
+  Banjir: Tinggi (debit 1639.6 m3/s, naik)
   Karhutla: aman — titik terdekat 103.3 km barat laut (Bathin Solapan, Riau)
-  Udara: AQI 28, Baik, cerah
+  Udara: AQI 26, Baik, cerah
 
 📈 *Pasar:*
   ▲ VOO (S&P 500): 669.79 (+1.79%)
@@ -41,14 +42,14 @@ Bursa saham global menguat (VOO +1,79%, QQQ +0,92%) dan CPO Bursa Malaysia memba
   💱 SGD/IDR: 14.241
 
 📰 *Berita sawit (Palm Pulse):*
-• Keberlanjutan Investasi Sawit Bisa Bergantung pada Dukungan Masyarakat Tempatan — InfoSAWIT
-• Problem Sosial Ekologis dan Kepastian Hukum Investasi — InfoSAWIT
-• Harga CPO KPBN Inacom Withdraw Pada Jumat (27/11/2026), Perdagangan Minyak Sawit di Bursa Malaysia Menguat — InfoSAWIT
-• Prancis Dukung Sekolah Kakao Nusantara, Perkuat Kemitraan Pendidikan dan Industri Kakao Indonesia — InfoSAWIT
-• Instiper Tekankan Kolaborasi dan Penguatan Ekosistem dalam Pengembangan Sekolah Kakao Nusantara — InfoSAWIT
-• Kementan Soroti Tata Kelola Kemitraan Sawit, Pengawasan dan Peremajaan Jadi Perhatian — InfoSAWIT
-• Honduras National Interpretation Public Consultation: 27 November 2026 – 26 January 2027 — RSPO
-• Bumitama Raih PROPER Hijau, Inovasi Pengelolaan Limbah dan Pemberdayaan Masyarakat Jadi Kunci — InfoSAWIT
+• Ekspor Minyak Sawit Dunia Terancam Turun 3 Juta Ton, Konsumsi Domestik Indonesia Jadi Sorotan — InfoSAWIT
+• Bappenas: Sekolah Kakao Nusantara Perkuat Produktivitas Petani dan Daya Saing Industri Kakao Nasional — InfoSAWIT
+• Guru Besar Universitas Jember Soroti Perlindungan Hak Ekonomi Petani dalam Kemitraan Sawit — InfoSAWIT
+• Joko Supriyono: Kemitraan Petani dan Perusahaan Harus Dibangun di Atas Kepercayaan — GAPKI (Bahasa)
+• GAPKI Tawarkan Skema Cegah Jual-Beli Kebun Plasma — GAPKI (Bahasa)
+• CPO Futures Seen Trading With Bearish Bias Next Week - Bernama — Google News · Market
+• Dari Kebun Sawit Rakyat untuk Memenuhi Kebutuhan Pangan Dunia - sawitsetara.co — Google News · Perkebunan (Bahasa)
+• Pungutan Ekspor Sawit 0,5% + Rp2,5 Juta per Kontrak - https://feedberry.com/ — Google News · Bahasa
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
