@@ -1,55 +1,56 @@
-📰 *BRIEF PAGI* — 29 Nov 2026
+📰 *BRIEF PAGI* — 30 Nov 2026
 
 🧠 *Ringkasan:*
+Berikut ringkasan eksekutif untuk keputusan kebun dan pasar hari ini:
+
 **Keputusan Kebun Hari Ini:**
-• **Harga TBS Riau:** Plasma Rp3.675/kg, Swadaya Rp3.527/kg.
-• **Pemupukan:** Tunda pemupukan karena hujan (15,1 mm hari ini, diprakirakan 22,3 mm besok).
-• **Panen & Angkut:** Siapkan mitigasi jalur angkut panen akibat status **Banjir Tinggi** (debit 1.639,6 m³/s, tren naik).
-• **Kemitraan Plasma:** Pantau skema kemitraan baru guna menjaga hak ekonomi dan mencegah alih kepemilikan lahan.
+• **Pemupukan:** **Tunda pemupukan**. Curah hujan sedang tinggi (19,5 mm, peluang 97%) dan berlanjut esok (15,2 mm) berisiko membilas pupuk.
+• **Panen & Angkut:** **Percepat angkut TBS**. Risiko tinggi akibat status banjir **Tinggi** (debit 1591,2 m³/s, tren naik) yang berpotensi memutus jalur logistik.
+• **Monitoring TBS & Koperasi:** Harga TBS Plasma Riau turun Rp62 menjadi Rp3.675/kg (Swadaya Rp3.527/kg); cermati pengawasan dan transparansi pengurus koperasi plasma setempat.
 
-**Sentimen Pasar:** 
-Bursa global menguat (VOO +1,79%, VEU +2,08%), namun CPO futures berpotensi *bearish* pekan depan walau harga diproyeksikan bertahan di atas RM4.100/ton pada Desember.
+**Sentimen Pasar:**
+Bursa saham global menguat (VOO +1,79%, QQQ +0,92%), tender CPO KPBN withdraw, tetapi harga di Bursa Malaysia menguat didorong proyeksi penurunan ekspor CPO dunia hingga 3 juta ton pada 2027.
 
-🌴 *Harga TBS Riau (2026-11-25 s/d 2026-12-01)*
-  Plasma: Rp3.675/kg
+🌴 *Harga TBS Riau (2026-11-20 s/d 2026-11-26)*
+  Plasma: Rp3.675/kg (turun Rp62)
   Swadaya: Rp3.527/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Ekspor minyak sawit mentah (CPO) global diperkirakan berpotensi turun hingga 3 juta ton pada 2027 akibat peningkatan konsumsi domestik Indonesia.
-• Harga CPO diproyeksikan mampu bertahan di atas level RM4.100 per ton pada Desember, didukung oleh daya saing harga dan risiko pasokan jangka panjang.
-• Isu perbaikan kemitraan antara perusahaan dan petani plasma serta perlindungan hak ekonomi pekebun menjadi fokus utama di Indonesia guna mencegah alih kepemilikan lahan.
-• Kepatuhan terhadap aturan deforestasi Uni Eropa (EUDR) masih menjadi tantangan mendasar bagi pekebun swadaya dalam mengakses pasar global.
+• Tata kelola kemitraan dan kebun plasma sawit di Indonesia menjadi sorotan utama, khususnya mengenai transparansi pengurus koperasi, perlindungan hak ekonomi petani, serta persoalan jual beli kavling kebun.
+• Ekspor minyak sawit dunia diproyeksikan berpotensi turun hingga 3 juta ton pada tahun 2027 akibat lonjakan konsumsi minyak sawit dalam negeri di Indonesia.
+• Pasar CPO domestik melalui tender KPBN berulang kali berakhir withdraw pada akhir November 2026, sementara pergerakan bursa sawit di Malaysia sempat melemah sebelum akhirnya menguat kembali.
+• Kementerian Pertanian, GAPKI, dan akademisi menekankan perlunya transformasi kemitraan, penguatan pengawasan koperasi plasma, perlindungan hak ekonomi petani, serta percepatan peremajaan kebun.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 15.1 mm (peluang 92%), 24.2–30.8°C
-  Angin Barat Daya 10.2 km/jam (hembusan 27)
+  Hujan lokal sedang, hujan 19.5 mm (peluang 97%), 24–30°C
+  Angin Selatan 8.6 km/jam (hembusan 17.3)
   Prakiraan:
-  2026-11-30: 22.3 mm, 93%
-  2026-12-01: 11.9 mm, 94%
-  2026-12-02: 2.8 mm, 83%
+  2026-12-01: 15.2 mm, 99%
+  2026-12-02: 3.2 mm, 81%
+  2026-12-03: 4.5 mm, 82%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Tinggi (debit 1639.6 m3/s, naik)
+  Banjir: Tinggi (debit 1591.2 m3/s, naik)
   Karhutla: aman — titik terdekat 103.3 km barat laut (Bathin Solapan, Riau)
-  Udara: AQI 26, Baik, cerah
+  Udara: AQI 35, Baik, cerah
 
 📈 *Pasar:*
   ▲ VOO (S&P 500): 669.79 (+1.79%)
   ▲ QQQ (Nasdaq 100): 650.99 (+0.92%)
   ▲ VEU (World ex-US): 77.89 (+2.08%)
-  💱 USD/SGD: 1.2903
-  💱 USD/IDR: 18.295
-  💱 SGD/IDR: 14.241
+  💱 USD/SGD: 1.2909
+  💱 USD/IDR: 18.375
+  💱 SGD/IDR: 14.237
 
 📰 *Berita sawit (Palm Pulse):*
+• Pengelolaan Plasma Sawit Disorot, Transparansi Koperasi dan Peralihan Lahan Jadi Tantangan — InfoSAWIT
 • Ekspor Minyak Sawit Dunia Terancam Turun 3 Juta Ton, Konsumsi Domestik Indonesia Jadi Sorotan — InfoSAWIT
 • Bappenas: Sekolah Kakao Nusantara Perkuat Produktivitas Petani dan Daya Saing Industri Kakao Nasional — InfoSAWIT
 • Guru Besar Universitas Jember Soroti Perlindungan Hak Ekonomi Petani dalam Kemitraan Sawit — InfoSAWIT
-• Joko Supriyono: Kemitraan Petani dan Perusahaan Harus Dibangun di Atas Kepercayaan — GAPKI (Bahasa)
-• GAPKI Tawarkan Skema Cegah Jual-Beli Kebun Plasma — GAPKI (Bahasa)
-• CPO Futures Seen Trading With Bearish Bias Next Week - Bernama — Google News · Market
-• Dari Kebun Sawit Rakyat untuk Memenuhi Kebutuhan Pangan Dunia - sawitsetara.co — Google News · Perkebunan (Bahasa)
-• Pungutan Ekspor Sawit 0,5% + Rp2,5 Juta per Kontrak - https://feedberry.com/ — Google News · Bahasa
+• Keberlanjutan Investasi Sawit Bisa Bergantung pada Dukungan Masyarakat Tempatan — InfoSAWIT
+• Problem Sosial Ekologis dan Kepastian Hukum Investasi — InfoSAWIT
+• Harga CPO KPBN Inacom Withdraw Pada Jumat (27/11/2026), Perdagangan Minyak Sawit di Bursa Malaysia Menguat — InfoSAWIT
+• Prancis Dukung Sekolah Kakao Nusantara, Perkuat Kemitraan Pendidikan dan Industri Kakao Indonesia — InfoSAWIT
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
