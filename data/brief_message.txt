@@ -1,56 +1,55 @@
-📰 *BRIEF PAGI* — 30 Nov 2026
+📰 *BRIEF PAGI* — 01 Des 2026
 
 🧠 *Ringkasan:*
-Berikut ringkasan eksekutif untuk keputusan kebun dan pasar hari ini:
+**Brief Pagi Kebun Sawit (Riau)**
 
-**Keputusan Kebun Hari Ini:**
-• **Pemupukan:** **Tunda pemupukan**. Curah hujan sedang tinggi (19,5 mm, peluang 97%) dan berlanjut esok (15,2 mm) berisiko membilas pupuk.
-• **Panen & Angkut:** **Percepat angkut TBS**. Risiko tinggi akibat status banjir **Tinggi** (debit 1591,2 m³/s, tren naik) yang berpotensi memutus jalur logistik.
-• **Monitoring TBS & Koperasi:** Harga TBS Plasma Riau turun Rp62 menjadi Rp3.675/kg (Swadaya Rp3.527/kg); cermati pengawasan dan transparansi pengurus koperasi plasma setempat.
+*   **Panen & Angkut:** Waspada potensi hambatan angkut karena debit air banjir agak tinggi (1411.5 m3/s) dan curah hujan sedang (27.4 mm).
+*   **Pemupukan:** Tunda pemupukan melihat curah hujan tinggi hari ini (27.4 mm) dan prakiraan hujan berlanjut (3–8 mm) untuk menghindari pencucian.
+*   **Keputusan Harga:** Harga TBS Riau turun Rp162/kg (Plasma: Rp3.675, Swadaya: Rp3.253), sesuaikan proyeksi margin kas.
+*   **Karhutla:** Aman, titik api terdekat masih jauh (167.3 km).
 
-**Sentimen Pasar:**
-Bursa saham global menguat (VOO +1,79%, QQQ +0,92%), tender CPO KPBN withdraw, tetapi harga di Bursa Malaysia menguat didorong proyeksi penurunan ekspor CPO dunia hingga 3 juta ton pada 2027.
+**Sentimen Pasar:** Bearish (Tertekan akibat oversupply di Malaysia, pelemahan harga CPO global/regional, dan stok tinggi).
 
-🌴 *Harga TBS Riau (2026-11-20 s/d 2026-11-26)*
-  Plasma: Rp3.675/kg (turun Rp62)
-  Swadaya: Rp3.527/kg
+🌴 *Harga TBS Riau (2026-12-02 s/d 2026-12-08)*
+  Plasma: Rp3.675/kg (turun Rp162)
+  Swadaya: Rp3.253/kg (turun Rp162)
 
 🧭 *Ringkasan Palm Pulse:*
-• Tata kelola kemitraan dan kebun plasma sawit di Indonesia menjadi sorotan utama, khususnya mengenai transparansi pengurus koperasi, perlindungan hak ekonomi petani, serta persoalan jual beli kavling kebun.
-• Ekspor minyak sawit dunia diproyeksikan berpotensi turun hingga 3 juta ton pada tahun 2027 akibat lonjakan konsumsi minyak sawit dalam negeri di Indonesia.
-• Pasar CPO domestik melalui tender KPBN berulang kali berakhir withdraw pada akhir November 2026, sementara pergerakan bursa sawit di Malaysia sempat melemah sebelum akhirnya menguat kembali.
-• Kementerian Pertanian, GAPKI, dan akademisi menekankan perlunya transformasi kemitraan, penguatan pengawasan koperasi plasma, perlindungan hak ekonomi petani, serta percepatan peremajaan kebun.
+• Pasar minyak sawit global dan regional awal Desember 2026 berada dalam tren tertekan akibat harga komoditas pesaing yang melemah serta tingginya stok di negara produsen.
+• Penurunan harga CPO berimbas langsung pada koreksi harga TBS di tingkat pekebun di beberapa daerah Indonesia seperti Riau dan Kalimantan Timur.
+• Masalah kelebihan pasokan di Malaysia dilaporkan mengganggu rantai pasok dan memicu penghentian pemrosesan di sebagian pabrik kelapa sawit.
+• Kinerja ekspor minyak sawit Indonesia menunjukkan kenaikan volume sebesar 5,91 persen dengan nilai total menembus US$ 22,95 miliar berdasarkan data terbaru.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 19.5 mm (peluang 97%), 24–30°C
-  Angin Selatan 8.6 km/jam (hembusan 17.3)
+  Hujan lokal sedang, hujan 27.4 mm (peluang 76%), 23.6–29.8°C
+  Angin Barat Laut 9.1 km/jam (hembusan 18)
   Prakiraan:
-  2026-12-01: 15.2 mm, 99%
-  2026-12-02: 3.2 mm, 81%
-  2026-12-03: 4.5 mm, 82%
+  2026-12-02: 2.9 mm, 80%
+  2026-12-03: 8.3 mm, 84%
+  2026-12-04: 7.4 mm, 75%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Tinggi (debit 1591.2 m3/s, naik)
-  Karhutla: aman — titik terdekat 103.3 km barat laut (Bathin Solapan, Riau)
-  Udara: AQI 35, Baik, cerah
+  Banjir: Agak tinggi (debit 1411.5 m3/s, stabil)
+  Karhutla: aman — titik terdekat 167.3 km barat laut (Rupat Utara, Riau)
+  Udara: AQI 21, Baik, cerah
 
 📈 *Pasar:*
-  ▲ VOO (S&P 500): 669.79 (+1.79%)
-  ▲ QQQ (Nasdaq 100): 650.99 (+0.92%)
-  ▲ VEU (World ex-US): 77.89 (+2.08%)
-  💱 USD/SGD: 1.2909
-  💱 USD/IDR: 18.375
-  💱 SGD/IDR: 14.237
+  ▲ VOO (S&P 500): 672.84 (+5.87%)
+  ▲ QQQ (Nasdaq 100): 658.15 (+8.17%)
+  ▲ VEU (World ex-US): 78.45 (+6.33%)
+  💱 USD/SGD: 1.2908
+  💱 USD/IDR: 18.365
+  💱 SGD/IDR: 14.231
 
 📰 *Berita sawit (Palm Pulse):*
-• Pengelolaan Plasma Sawit Disorot, Transparansi Koperasi dan Peralihan Lahan Jadi Tantangan — InfoSAWIT
-• Ekspor Minyak Sawit Dunia Terancam Turun 3 Juta Ton, Konsumsi Domestik Indonesia Jadi Sorotan — InfoSAWIT
-• Bappenas: Sekolah Kakao Nusantara Perkuat Produktivitas Petani dan Daya Saing Industri Kakao Nasional — InfoSAWIT
-• Guru Besar Universitas Jember Soroti Perlindungan Hak Ekonomi Petani dalam Kemitraan Sawit — InfoSAWIT
-• Keberlanjutan Investasi Sawit Bisa Bergantung pada Dukungan Masyarakat Tempatan — InfoSAWIT
-• Problem Sosial Ekologis dan Kepastian Hukum Investasi — InfoSAWIT
-• Harga CPO KPBN Inacom Withdraw Pada Jumat (27/11/2026), Perdagangan Minyak Sawit di Bursa Malaysia Menguat — InfoSAWIT
-• Prancis Dukung Sekolah Kakao Nusantara, Perkuat Kemitraan Pendidikan dan Industri Kakao Indonesia — InfoSAWIT
+• November 30, 2026 Commodity Price Position at the Closing of Physical Exchange & Market — GAPKI
+• Posisi Harga Komoditas pada Penutupan Bursa & Pasar Fisik, 30 November 2026 — GAPKI (Bahasa)
+• Harga Sawit Hari Ini 1 Desember 2026 Lanjut Melemah, Bursa Dalian Tertekan - Marketeers — Google News · Malaysia (Bahasa)
+• Harga CPO Turun Dua Hari ke 4.231 Ringgit per Ton - cwibc.co.id — Google News · Malaysia (Bahasa)
+• Harga CPO Turun Dua Hari Tertekan Pasar Minyak Nabati - Limapagi — Google News · Malaysia (Bahasa)
+• Palm Oil Prices Malaysia, 1 Dec 2026: Pressured by High Stocks — CMB News
+• Malaysian palm oil prices head for steepest monthly decline in 19 months - УкрАгроКонсалт — Google News · Malaysia
+• Palm Oil Prices Malaysia, 1 Dec 2026: Under Pressure on High Stocks — CMB News
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
