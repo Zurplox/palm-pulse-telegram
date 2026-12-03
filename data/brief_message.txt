@@ -1,55 +1,56 @@
-📰 *BRIEF PAGI* — 03 Des 2026
+📰 *BRIEF PAGI* — 04 Des 2026
 
 🧠 *Ringkasan:*
-**Keputusan Kebun Hari Ini:**
-• **Harga TBS Riau Turun:** Plasma Rp3.351/kg (-Rp162) dan Swadaya Rp3.160/kg (-Rp117). Efisiensikan biaya operasional panen.
-• **Pemupukan:** Tunda hari ini akibat hujan sedang (12,1 mm, peluang 100%). Lanjutkan pada 4–5 Des saat curah hujan menurun (2,1–4,1 mm).
-• **Panen & Pengangkutan:** Tetap berjalan. Status banjir normal (debit turun), karhutla aman, dan udara baik (AQI 37). Rawat jalan kebun agar pengangkutan tidak terhambat.
-• **Persiapan Jangka Panjang:** Mulai lakukan pendataan kebun untuk menghadapi regulasi EUDR dan kebijakan B50.
+Berikut ringkasan eksekutif untuk keputusan operasional kebun dan portofolio hari ini:
 
-**Sentimen Pasar:**
-Harga sawit tertekan akibat stok tinggi dan ekspor lemah meski ada permintaan positif dari India; bursa saham global menguat tajam (VOO +3,01%, QQQ +4,7%).
+* **Harga TBS Riau:** Turun Rp162/kg (Plasma: Rp3.026/kg, Swadaya: Rp3.132/kg).
+* **Pemupukan & Cuaca:** **Tunda pemupukan** akibat gerimis/hujan lebat (5,2 mm, peluang 88%) yang diprakirakan berlanjut hingga beberapa hari ke depan.
+* **Panen & Angkut:** Pengangkutan dan panen tetap dapat berjalan; kondisi banjir normal (stabil) dan karhutla aman.
+* **Portofolio Investor:** Saham global menguat tajam (VOO +3,13%, QQQ +6,03%), dengan kurs USD/IDR di level 18.431.
+
+**Sentimen Pasar:** CPO cenderung *bearish* akibat kekhawatiran stok melimpah dan lemahnya permintaan ekspor, sementara pasar ekuitas global *bullish*.
 
 🌴 *Harga TBS Riau (2026-12-02 s/d 2026-12-08)*
-  Plasma: Rp3.351/kg (turun Rp162)
-  Swadaya: Rp3.160/kg (turun Rp117)
+  Plasma: Rp3.026/kg (turun Rp162)
+  Swadaya: Rp3.132/kg (turun Rp162)
 
 🧭 *Ringkasan Palm Pulse:*
-• Industri kelapa sawit global dan domestik menghadapi dinamika harga yang melemah akibat tingginya stok dan lemahnya ekspor di bursa berjangka, meskipun ada pergeseran permintaan positif dari India.
-• Di tingkat regional, persiapan menghadapi kebijakan B50 dan aturan ketat EUDR menjadi fokus utama untuk memperkuat posisi tawar serta rantai hilirisasi pekebun.
-• Isu infrastruktur lokal seperti jalan rusak pasca banjir di Aceh terbukti menekan harga TBS tingkat petani secara langsung, sementara di Malaysia MPOB didesak menyelidiki rincian pengiriman.
-• Pemprov Kalimantan Barat mengoptimalkan Dana Bagi Hasil sawit untuk mendata pekebun dan memperluas jaminan sosial, sementara di Riau harga TBS plasma umur 9 tahun tercatat stabil di angka Rp3.675 per kilogram untuk periode 25 November hingga 1 Desember 2026.
+• Industri sawit global dan domestik pada awal Desember 2026 diwarnai oleh tantangan pelemahan harga akibat kekhawatiran lonjakan stok dan lesunya permintaan ekspor.
+• Sertifikasi keberlanjutan menunjukkan kemajuan di tingkat pekebun mandiri, seperti pencapaian sertifikasi MSPO di Malaysia dan RSPO di Aceh Singkil.
+• Peraturan dan kepatuhan tata niaga TBS serta penyelesaian dokumen legalitas seperti STDB masih menjadi isu krusial yang menekan kesejahteraan pekebun di berbagai daerah.
+• Komisi II DPRD Kaltara mendesak agar pabrik kelapa sawit mematuhi ketentuan harga TBS yang berlaku demi keadilan bagi pekebun.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 12.1 mm (peluang 100%), 23.8–31.5°C
-  Angin Utara 9.8 km/jam (hembusan 23)
+  Gerimis lebat, hujan 5.2 mm (peluang 88%), 23.5–30.2°C
+  Angin Utara 9.1 km/jam (hembusan 22.3)
   Prakiraan:
-  2026-12-03: 7.8 mm, 90%
-  2026-12-04: 2.1 mm, 84%
-  2026-12-05: 4.1 mm, 84%
+  2026-12-04: 0.8 mm, 82%
+  2026-12-05: 4.8 mm, 87%
+  2026-12-06: 4.5 mm, 75%
+  (data cuaca berumur 28 jam, feed belum diperbarui)
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 1290.2 m3/s, turun)
+  Banjir: Normal (debit 1344.9 m3/s, stabil)
   Karhutla: aman — titik terdekat 167.3 km barat laut (Rupat Utara, Riau)
-  Udara: AQI 37, Baik, cerah
+  Udara: AQI 40, Baik, cerah
 
 📈 *Pasar:*
-  ▲ VOO (S&P 500): 680.57 (+3.01%)
-  ▲ QQQ (Nasdaq 100): 668.12 (+4.7%)
-  ▲ VEU (World ex-US): 79.39 (+3.99%)
-  💱 USD/SGD: 1.2942
-  💱 USD/IDR: 18.300
-  💱 SGD/IDR: 14.144
+  ▲ VOO (S&P 500): 679.48 (+3.13%)
+  ▲ QQQ (Nasdaq 100): 672.16 (+6.03%)
+  ▲ VEU (World ex-US): 79.62 (+4.19%)
+  💱 USD/SGD: 1.2946
+  💱 USD/IDR: 18.431
+  💱 SGD/IDR: 14.239
 
 📰 *Berita sawit (Palm Pulse):*
-• Pemprov Kalbar Optimalkan DBH Sawit untuk Pendataan Pekebun dan Perluasan Jaminan Sosial — Pontianak Post
-• B50 dan EUDR di Depan Mata: Petani Sawit Harus Bersiap dan Perkuat Posisi Tawar — Pontianak Post
-• Crocodile threatening plantation workers captured in Sungai Lengan — The Star
-• Petani Aceh Merana, Harga TBS Sawit Terendah Rp2.000/kg Imbas Jalan Rusak Pasca Banjir — Sawit Indonesia
-• JPMorgan’s 2027 crop price thesis: where grain, sugar and palm oil futures stand now - Investing.com — Google News · Market
-• Palm Oil China, 2 Dec 2026: Demand Cut Weighs on Outlook — CMB News
-• Palm Oil Prices India, 2 Dec 2026: Demand Shifts to Palm — CMB News
-• Harga TBS Sawit Plasma Riau 25 November–1 Desember 2026, Umur 9 Tahun Rp3.675 - HaiSawit — Google News · Perkebunan (Bahasa)
+• More than 81% of smallholders’ oil palm plantations MSPO-certified — Plantation Ministry — The Edge Malaysia
+• CPO Futures End Lower On Sluggish Export Demand - Bernama — Google News · Market
+• Malaysia has too much palm oil — KLSE Screener
+• Komisi II DPRD Kaltara Minta Pabrik Sawit Patuh pada Ketentuan Harga TBS — Kaltara Aktual
+• Palm oil drops over 1% on stockpile concerns, weaker ringgit caps losses — KLSE Screener
+• STDB Belum Selesai, Harga TBS Tertekan, Kawali Tarigan: Pekebun Sawit Semakin Terpuruk - sawitsetara.co — Google News · Perkebunan (Bahasa)
+• Palm oil blending activities comply with regulations — MPOB — The Edge Malaysia
+• December 2, 2026 Commodity Price Position at the Closing of Physical Exchange & Market — GAPKI
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
