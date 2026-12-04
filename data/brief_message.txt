@@ -1,14 +1,14 @@
 📰 *BRIEF PAGI* — 04 Des 2026
 
 🧠 *Ringkasan:*
-Berikut ringkasan eksekutif untuk keputusan operasional kebun dan portofolio hari ini:
+**Poin Keputusan Kebun Hari Ini:**
 
-* **Harga TBS Riau:** Turun Rp162/kg (Plasma: Rp3.026/kg, Swadaya: Rp3.132/kg).
-* **Pemupukan & Cuaca:** **Tunda pemupukan** akibat gerimis/hujan lebat (5,2 mm, peluang 88%) yang diprakirakan berlanjut hingga beberapa hari ke depan.
-* **Panen & Angkut:** Pengangkutan dan panen tetap dapat berjalan; kondisi banjir normal (stabil) dan karhutla aman.
-* **Portofolio Investor:** Saham global menguat tajam (VOO +3,13%, QQQ +6,03%), dengan kurs USD/IDR di level 18.431.
+* **Harga TBS Turun:** Harga TBS Riau periode ini melemah; Plasma menjadi Rp3.026/kg dan Swadaya Rp3.132/kg (keduanya turun Rp162/kg).
+* **Panen & Pemupukan:** Gerimis hari ini (3,8 mm, 88%) dan curah hujan diprakirakan memuncak pada 6 Des (11,7 mm). Segerakan panen dan tunda pemupukan untuk menghindari terbuangnya pupuk akibat aliran air.
+* **Pengangkutan & Logistik:** Pengangkutan TBS lancar (kondisi banjir normal/stabil), namun tetap siaga Karhutla karena status Waspada dengan titik api terdekat 42,2 km (Pangkalan Kerinci).
 
-**Sentimen Pasar:** CPO cenderung *bearish* akibat kekhawatiran stok melimpah dan lemahnya permintaan ekspor, sementara pasar ekuitas global *bullish*.
+**Sentimen Pasar:** 
+Pasar CPO tertekan akibat lonjakan stok dan lesunya permintaan ekspor, meski pasar saham global menguat tajam (Nasdaq +6,03%, S&P 500 +3,13%).
 
 🌴 *Harga TBS Riau (2026-12-02 s/d 2026-12-08)*
   Plasma: Rp3.026/kg (turun Rp162)
@@ -20,27 +20,26 @@ Berikut ringkasan eksekutif untuk keputusan operasional kebun dan portofolio har
 • Peraturan dan kepatuhan tata niaga TBS serta penyelesaian dokumen legalitas seperti STDB masih menjadi isu krusial yang menekan kesejahteraan pekebun di berbagai daerah.
 • Komisi II DPRD Kaltara mendesak agar pabrik kelapa sawit mematuhi ketentuan harga TBS yang berlaku demi keadilan bagi pekebun.
 
-🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Gerimis lebat, hujan 5.2 mm (peluang 88%), 23.5–30.2°C
-  Angin Utara 9.1 km/jam (hembusan 22.3)
+🌦️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Gerimis, hujan 3.8 mm (peluang 88%), 24.1–30.5°C
+  Angin Barat Laut 11.5 km/jam (hembusan 23)
   Prakiraan:
-  2026-12-04: 0.8 mm, 82%
-  2026-12-05: 4.8 mm, 87%
-  2026-12-06: 4.5 mm, 75%
-  (data cuaca berumur 28 jam, feed belum diperbarui)
+  2026-12-05: 3.4 mm, 92%
+  2026-12-06: 11.7 mm, 81%
+  2026-12-07: 2.1 mm, 90%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 1344.9 m3/s, stabil)
-  Karhutla: aman — titik terdekat 167.3 km barat laut (Rupat Utara, Riau)
-  Udara: AQI 40, Baik, cerah
+  Banjir: Normal (debit 1366.7 m3/s, stabil)
+  Karhutla: waspada — titik terdekat 42.2 km selatan (Pangkalan Kerinci, Riau)
+  Udara: AQI 35, Baik, cerah
 
 📈 *Pasar:*
   ▲ VOO (S&P 500): 679.48 (+3.13%)
   ▲ QQQ (Nasdaq 100): 672.16 (+6.03%)
   ▲ VEU (World ex-US): 79.62 (+4.19%)
-  💱 USD/SGD: 1.2946
-  💱 USD/IDR: 18.431
-  💱 SGD/IDR: 14.239
+  💱 USD/SGD: 1.2968
+  💱 USD/IDR: 18.400
+  💱 SGD/IDR: 14.196
 
 📰 *Berita sawit (Palm Pulse):*
 • More than 81% of smallholders’ oil palm plantations MSPO-certified — Plantation Ministry — The Edge Malaysia
