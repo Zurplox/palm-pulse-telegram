@@ -1,55 +1,55 @@
-📰 *BRIEF PAGI* — 06 Des 2026
+📰 *BRIEF PAGI* — 07 Des 2026
 
 🧠 *Ringkasan:*
-**Ringkasan Keputusan Kebun Hari Ini:**
+**Keputusan Kebun Hari Ini:**
 
-• **Pemupukan**: Tunda pemupukan akibat potensi hujan sedang hingga tinggi berlanjut (10,2–17,6 mm, peluang hingga 99%) untuk mencegah pencucian pupuk.
-• **Panen & Angkut**: Segerakan panen dan pengangkutan TBS sebelum cuaca memburuk dan guna mengantisipasi tren penurunan harga TBS Riau (Plasma Rp2.215/kg, Swadaya Rp3.160/kg, keduanya turun Rp162).
-• **Kewaspadaan Kebun**: Operasional angkutan banjir dalam kondisi normal (debit turun), namun tetap siaga Karhutla karena terdeteksi titik terdekat 42,2 km di Pangkalan Kerinci (AQI 51/Sedang).
+* **Panen & Angkut:** Percepat panen dan pengangkutan sebelum curah hujan meningkat 3 hari ke depan (7–11,7 mm, peluang hingga 98%). Manfaatkan momentum kenaikan TBS Swadaya Riau (Rp3.109/kg, naik Rp56), di saat TBS Plasma turun (Rp2.045/kg).
+* **Pemupukan:** Tunda pemupukan hari ini karena hujan lokal sedang (15,3 mm, peluang 75%) dan tingginya potensi guyuran hujan berlanjut.
+* **Keamanan & Operasional:** Pantau area dari karhutla seiring status waspada titik panas 42,2 km di Pangkalan Kerinci (AQI 51, berkabut tipis). Debit air/banjir terpantau normal.
 
 **Sentimen Pasar:** 
-Harga CPO cenderung tertekan (turun 0,37% di Bursa Malaysia) akibat minyak kedelai meski ditopang impor India, sementara pasar saham bervariasi (QQQ +0,53%, VOO -0,06%) dan USD/IDR berada di 18.400.
+Harga TBS swadaya/domestik menguat di tengah pelemahan bursa Malaysia, USD/IDR di Rp18.400, dan saham global bergerak variatif (QQQ +0,53%, VOO -0,06%).
 
 🌴 *Harga TBS Riau (2026-12-02 s/d 2026-12-08)*
-  Plasma: Rp2.215/kg (turun Rp162)
-  Swadaya: Rp3.160/kg (turun Rp162)
+  Plasma: Rp2.045/kg (turun Rp85)
+  Swadaya: Rp3.109/kg (naik Rp56)
 
 🧭 *Ringkasan Palm Pulse:*
-• Indonesia dan Malaysia terus mendorong Uni Eropa agar mengakui sertifikasi nasional ISPO dan MSPO untuk mempermudah ekspor di tengah aturan ketat EUDR.
-• Harga CPO pasar global bergerak fluktuatif dan cenderung tertekan oleh penurunan harga minyak kedelai saingan, namun ditopang oleh tingginya permintaan impor dari India dan pelemahan mata uang Ringgit.
-• Operasional beberapa pabrik kelapa sawit di Malaysia terhenti sementara karena tangki penyimpanan penuh, sementara harga TBS di tingkat petani Indonesia mengalami penyesuaian seperti penurunan di Riau.
-• Pemerintah menetapkan kebijakan baru bahwa seluruh ekspor minyak sawit wajib melalui Portal NADI mulai 1 Januari 2027, di mana eksportir harus menyiapkan dokumen kontrak dan membayar biaya verifikasi.
+• Tren harga CPO domestik di KPBN dan harga TBS mitra di beberapa wilayah Indonesia mengalami kenaikan, di tengah pelemahan harga mingguan minyak sawit di bursa Malaysia akibat penurunan harga minyak kedelai dan lesunya permintaan.
+• Malaysia menghadapi kendala operasional setelah MPOB melaporkan sejumlah pabrik kelapa sawit berhenti sementara akibat tangki penyimpanan yang penuh, di saat Malaysia bersiap memimpin CPOPC pada tahun 2027 untuk memperluas akses pasar global.
+• Industri sawit terus didorong untuk melakukan mekanisasi demi mengatasi kelangkaan tenaga kerja, serta memperkuat rantai pasok berkelanjutan untuk memenuhi regulasi ISPO dan EUDR.
+• Harga TBS sawit mitra di beberapa daerah naik pada awal Desember 2026, seperti di Sumatera Barat yang mencapai Rp3.541,19 per kg untuk umur tanaman 10–20 tahun dan Jambi yang naik sebesar Rp56,35 per kg.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 17.6 mm (peluang 82%), 24–31.2°C
-  Angin Selatan 11.6 km/jam (hembusan 27)
+  Hujan lokal sedang, hujan 15.3 mm (peluang 75%), 23.4–31.6°C
+  Angin Barat Laut 11.8 km/jam (hembusan 21.2)
   Prakiraan:
-  2026-12-07: 15.3 mm, 80%
-  2026-12-08: 15.4 mm, 99%
-  2026-12-09: 10.2 mm, 88%
+  2026-12-08: 7 mm, 98%
+  2026-12-09: 11.7 mm, 92%
+  2026-12-10: 11.3 mm, 96%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 994.4 m3/s, turun)
+  Banjir: Normal (debit 996.7 m3/s, turun)
   Karhutla: waspada — titik terdekat 42.2 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 51, Sedang, cerah
+  Udara: AQI 51, Sedang, berkabut tipis
 
 📈 *Pasar:*
   ▼ VOO (S&P 500): 669.37 (-0.06%)
   ▲ QQQ (Nasdaq 100): 654.41 (+0.53%)
   ▲ VEU (World ex-US): 78.85 (+1.23%)
-  💱 USD/SGD: 1.2951
+  💱 USD/SGD: 1.2957
   💱 USD/IDR: 18.400
-  💱 SGD/IDR: 14.217
+  💱 SGD/IDR: 14.205
 
 📰 *Berita sawit (Palm Pulse):*
-• Indonesia dan Malaysia Dorong Uni Eropa Akui Sertifikasi Sawit ISPO dan MSPO - Stapo.id — Google News · Malaysia (Bahasa)
-• Kalsel Kembangkan Integrasi Sapi dan Sawit untuk Dukung Swasembada Daging Nasional - HaiSawit — Google News · Perkebunan (Bahasa)
-• Malaysia to expand global palm oil markets and protect smallholders next year - 联合早报 — Google News · Malaysia
-• Harga CPO Turun 0,37 Persen di Bursa Malaysia - cwibc.co.id — Google News · Pasar (Bahasa)
-• Harga CPO Turun 0,37 Persen di Bursa Malaysia - Limapagi — Google News · Malaysia (Bahasa)
-• Malaysia to push for wider palm oil market access as it takes global producers’ council chair in 2027 — Malay Mail
-• Some palm oil mills halted as storage runs out — MPOB — The Edge Malaysia
-• CPO Futures Expected To Remain Range-Bound Next Week - BernamaBiz — Google News · Market
+• Koperasi Sawit Belayan Sejahtera Raih Skor A CDP Climate 2026, Satu-satunya Koperasi asal Indonesia — InfoSAWIT
+• Krisis Tenaga Kerja, Murugan Raman Dorong Transformasi SDM dan Mekanisasi Perkebunan Sawit — InfoSAWIT
+• Malaysia targets broader palm oil market access — KLSE Screener
+• Kelangkaan Tenaga Kerja Mencuat, Mekanisasi Jadi Kunci Masa Depan Perkebunan Sawit — InfoSAWIT
+• Hadapi EUDR dan ISPO, Sinar Mas Agribusiness and Food Perkuat Rantai Pasok Sawit Berkelanjutan — InfoSAWIT
+• Harga TBS Sawit Sumbar Periode I Desember 2026 Naik, Umur 10–20 Tahun Tembus Rp3.541,19 per Kg — InfoSAWIT
+• Pungutan Ekspor CPO Turun 20 Persen pada November 2026 — شبكة تواصل الإخبارية
+• Nigeria Resmi Bergabung dengan CPOPC, Negara Produsen Sawit Perkuat Solidaritas Global — InfoSAWIT
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
