@@ -1,55 +1,54 @@
-📰 *BRIEF PAGI* — 07 Des 2026
+📰 *BRIEF PAGI* — 08 Des 2026
 
 🧠 *Ringkasan:*
-**Keputusan Kebun Hari Ini:**
+• **Panen & Angkut**: Waspada cuaca badai petir dan hujan (19.3 mm) hari ini hingga 11 Desember; pastikan akses evakuasi/angkut TBS aman meski debit sungai stabil (normal).
+• **Pemupukan**: Tunda pemupukan terbuka karena potensi hujan lebat 100% hari ini untuk menghindari pencucian hara.
+• **Operasional Kebun**: Karhutla berstatus waspada (titik terdekat 42.4 km di Pangkalan Kerinci); pantau titik api secara berkala.
+• **Strategi Harga**: Manfaatkan kenaikan harga TBS swadaya (Rp3.109/kg) di tengah tekanan harga CPO global dan proyeksi penurunan ekspor akibat B50.
 
-* **Panen & Angkut:** Percepat panen dan pengangkutan sebelum curah hujan meningkat 3 hari ke depan (7–11,7 mm, peluang hingga 98%). Manfaatkan momentum kenaikan TBS Swadaya Riau (Rp3.109/kg, naik Rp56), di saat TBS Plasma turun (Rp2.045/kg).
-* **Pemupukan:** Tunda pemupukan hari ini karena hujan lokal sedang (15,3 mm, peluang 75%) dan tingginya potensi guyuran hujan berlanjut.
-* **Keamanan & Operasional:** Pantau area dari karhutla seiring status waspada titik panas 42,2 km di Pangkalan Kerinci (AQI 51, berkabut tipis). Debit air/banjir terpantau normal.
-
-**Sentimen Pasar:** 
-Harga TBS swadaya/domestik menguat di tengah pelemahan bursa Malaysia, USD/IDR di Rp18.400, dan saham global bergerak variatif (QQQ +0,53%, VOO -0,06%).
+Sentimen Pasar: Bearish / Tekanan Harga CPO Global.
 
 🌴 *Harga TBS Riau (2026-12-02 s/d 2026-12-08)*
-  Plasma: Rp2.045/kg (turun Rp85)
+  Plasma: Rp1.875/kg (turun Rp85)
   Swadaya: Rp3.109/kg (naik Rp56)
+  Umum: Rp3.410/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Tren harga CPO domestik di KPBN dan harga TBS mitra di beberapa wilayah Indonesia mengalami kenaikan, di tengah pelemahan harga mingguan minyak sawit di bursa Malaysia akibat penurunan harga minyak kedelai dan lesunya permintaan.
-• Malaysia menghadapi kendala operasional setelah MPOB melaporkan sejumlah pabrik kelapa sawit berhenti sementara akibat tangki penyimpanan yang penuh, di saat Malaysia bersiap memimpin CPOPC pada tahun 2027 untuk memperluas akses pasar global.
-• Industri sawit terus didorong untuk melakukan mekanisasi demi mengatasi kelangkaan tenaga kerja, serta memperkuat rantai pasok berkelanjutan untuk memenuhi regulasi ISPO dan EUDR.
-• Harga TBS sawit mitra di beberapa daerah naik pada awal Desember 2026, seperti di Sumatera Barat yang mencapai Rp3.541,19 per kg untuk umur tanaman 10–20 tahun dan Jambi yang naik sebesar Rp56,35 per kg.
+• Industri sawit global menghadapi dinamika harga CPO yang tertekan di bursa akibat lonjakan stok dan melemahnya permintaan ekspor, sementara permintaan di pasar domestik tetap kuat untuk mendukung program hilirisasi dan energi.
+• Kebijakan strategis seperti percepatan peremajaan kebun, perluasan pendanaan riset untuk smart plantation, serta kepastian pengecualian sertifikasi halal bagi CPO, CPKO, dan palm kernel menjadi fokus utama pengembangan di Indonesia.
+• Di tingkat internasional, sektor sawit didorong untuk memperkuat daya saing melalui standar sertifikasi seperti RSPO dan MSPO, di tengah proyeksi penurunan ekspor Indonesia akibat dampak El Niño dan penerapan mandat B50.
+• BPDP membuka peluang pendanaan riset dan startup kampus untuk mendukung pengembangan perkebunan berbasis teknologi kecerdasan buatan atau smart plantation agar produktivitas semakin meningkat.
 
-🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 15.3 mm (peluang 75%), 23.4–31.6°C
-  Angin Barat Laut 11.8 km/jam (hembusan 21.2)
+⛈️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Badai petir, hujan 19.3 mm (peluang 100%), 24.5–30.6°C
+  Angin Barat Laut 8.4 km/jam (hembusan 22.7)
   Prakiraan:
-  2026-12-08: 7 mm, 98%
-  2026-12-09: 11.7 mm, 92%
-  2026-12-10: 11.3 mm, 96%
+  2026-12-09: 7.8 mm, 98%
+  2026-12-10: 5.2 mm, 94%
+  2026-12-11: 8.8 mm, 96%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 996.7 m3/s, turun)
-  Karhutla: waspada — titik terdekat 42.2 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 51, Sedang, berkabut tipis
+  Banjir: Normal (debit 1038.9 m3/s, stabil)
+  Karhutla: waspada — titik terdekat 42.4 km selatan (Pangkalan Kerinci, Riau)
+  Udara: AQI 48, Baik, berkabut tipis
 
 📈 *Pasar:*
-  ▼ VOO (S&P 500): 669.37 (-0.06%)
-  ▲ QQQ (Nasdaq 100): 654.41 (+0.53%)
-  ▲ VEU (World ex-US): 78.85 (+1.23%)
-  💱 USD/SGD: 1.2957
-  💱 USD/IDR: 18.400
-  💱 SGD/IDR: 14.205
+  ▼ VOO (S&P 500): 662.89 (-1.48%)
+  ▼ QQQ (Nasdaq 100): 644.16 (-2.13%)
+  ▼ VEU (World ex-US): 78.37 (-0.1%)
+  💱 USD/SGD: 1.2928
+  💱 USD/IDR: 18.375
+  💱 SGD/IDR: 14.215
 
 📰 *Berita sawit (Palm Pulse):*
-• Koperasi Sawit Belayan Sejahtera Raih Skor A CDP Climate 2026, Satu-satunya Koperasi asal Indonesia — InfoSAWIT
-• Krisis Tenaga Kerja, Murugan Raman Dorong Transformasi SDM dan Mekanisasi Perkebunan Sawit — InfoSAWIT
-• Malaysia targets broader palm oil market access — KLSE Screener
-• Kelangkaan Tenaga Kerja Mencuat, Mekanisasi Jadi Kunci Masa Depan Perkebunan Sawit — InfoSAWIT
-• Hadapi EUDR dan ISPO, Sinar Mas Agribusiness and Food Perkuat Rantai Pasok Sawit Berkelanjutan — InfoSAWIT
-• Harga TBS Sawit Sumbar Periode I Desember 2026 Naik, Umur 10–20 Tahun Tembus Rp3.541,19 per Kg — InfoSAWIT
-• Pungutan Ekspor CPO Turun 20 Persen pada November 2026 — شبكة تواصل الإخبارية
-• Nigeria Resmi Bergabung dengan CPOPC, Negara Produsen Sawit Perkuat Solidaritas Global — InfoSAWIT
+• Shanghai — Ministry of Foreign Affairs Malaysia
+• Kebun Plasma Harus Sejahterakan Petani, BPDP Soroti Distribusi Manfaat Ekonomi - sawitsetara.co — Google News · Perkebunan (Bahasa)
+• Merangkak Naik, Harga TBS Sawit Plasma Riau Periode Ini Dibeli Rp3.581,17/kg - elaeis.co — Google News · Pasar (Bahasa)
+• Palm Oil’s Role in Algeria’s Bakery and Confectionery Industries — MPOC
+• Palm Oil Prices Could Dip Below RM4,200 — BusinessToday Malaysia
+• BPDP Buka Peluang Pendanaan Riset dan Startup Kampus untuk Dukung Smart Plantation — InfoSAWIT
+• Percepat Peremajaan agar Indonesia Tetap Jadi Juara Minyak Nabati — GAPKI (Bahasa)
+• Guatemala National Interpretation Public Consultation: 8 December 2026 – 7 February 2027 — RSPO
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
