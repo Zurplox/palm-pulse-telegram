@@ -1,54 +1,56 @@
-📰 *BRIEF PAGI* — 08 Des 2026
+📰 *BRIEF PAGI* — 09 Des 2026
 
 🧠 *Ringkasan:*
-• **Panen & Angkut**: Waspada cuaca badai petir dan hujan (19.3 mm) hari ini hingga 11 Desember; pastikan akses evakuasi/angkut TBS aman meski debit sungai stabil (normal).
-• **Pemupukan**: Tunda pemupukan terbuka karena potensi hujan lebat 100% hari ini untuk menghindari pencucian hara.
-• **Operasional Kebun**: Karhutla berstatus waspada (titik terdekat 42.4 km di Pangkalan Kerinci); pantau titik api secara berkala.
-• **Strategi Harga**: Manfaatkan kenaikan harga TBS swadaya (Rp3.109/kg) di tengah tekanan harga CPO global dan proyeksi penurunan ekspor akibat B50.
+**Keputusan Kebun Hari Ini:**
+* **Panen & Angkut:** Maksimalkan panen dan angkut TBS hari ini memanfaatkan kenaikan harga (Swadaya Rp3.225/kg, Plasma Rp2.011/kg) serta kondisi debit air yang normal/turun (866 m³/s).
+* **Logistik Angkutan:** Percepat pengiriman sebelum jalur kebun terganggu curah hujan yang diprakirakan meningkat tajam pada 10–11 Desember (13–14,6 mm).
+* **Pemupukan:** Tunda pemupukan tabur karena peluang hujan mencapai 98% hari ini dan kian lebat esok hari, berisiko tinggi tercuci.
+* **Keamanan/Operasional:** Siagakan tim kebun terhadap karhutla menyusul status waspada titik api terdekat (42,4 km di Pangkalan Kerinci) dan udara berkabut tipis.
 
-Sentimen Pasar: Bearish / Tekanan Harga CPO Global.
+**Sentimen Pasar:** 
+Bearish; harga CPO global tertekan ke level terendah 9 bulan diiringi kejatuhan tajam bursa saham (VOO -1,98%, QQQ -3,03%) dan USD/IDR di posisi Rp18.385.
 
-🌴 *Harga TBS Riau (2026-12-02 s/d 2026-12-08)*
-  Plasma: Rp1.875/kg (turun Rp85)
-  Swadaya: Rp3.109/kg (naik Rp56)
+🌴 *Harga TBS Riau (2026-12-09 s/d 2026-12-15)*
+  Plasma: Rp2.011/kg (naik Rp68)
+  Swadaya: Rp3.225/kg (naik Rp70)
   Umum: Rp3.410/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Industri sawit global menghadapi dinamika harga CPO yang tertekan di bursa akibat lonjakan stok dan melemahnya permintaan ekspor, sementara permintaan di pasar domestik tetap kuat untuk mendukung program hilirisasi dan energi.
-• Kebijakan strategis seperti percepatan peremajaan kebun, perluasan pendanaan riset untuk smart plantation, serta kepastian pengecualian sertifikasi halal bagi CPO, CPKO, dan palm kernel menjadi fokus utama pengembangan di Indonesia.
-• Di tingkat internasional, sektor sawit didorong untuk memperkuat daya saing melalui standar sertifikasi seperti RSPO dan MSPO, di tengah proyeksi penurunan ekspor Indonesia akibat dampak El Niño dan penerapan mandat B50.
-• BPDP membuka peluang pendanaan riset dan startup kampus untuk mendukung pengembangan perkebunan berbasis teknologi kecerdasan buatan atau smart plantation agar produktivitas semakin meningkat.
+• Industri kelapa sawit global dan domestik menghadapi dinamika harga yang melemah, tantangan iklim, serta pergeseran kebijakan strategis yang memengaruhi volume ekspor dan produksi CPO.
+• Di Indonesia, fokus utama tertuju pada kesiapan menghadapi mandatori B50, penurunan proyeksi ekspor serta produksi akibat El Nino, dan peresmian asosiasi baru untuk Pabrik Kelapa Sawit Tanpa Kebun atau APIPTARA.
+• Pasar Malaysia mencatat penurunan harga FCPO ke level terendah dalam sembilan bulan terakhir yang dipicu oleh pelemahan harga minyak mentah dan bursa Dalian, di tengah pembersihan nama eksportir dari tuduhan kesalahan pelabelan oleh MPOB.
+• GAPKI memproyeksikan produksi sawit nasional pada tahun 2027 turun sekitar dua juta ton atau 3,11 persen menjadi 59,87 juta ton, sementara volume ekspor diperkirakan menyusut 12,27 persen akibat kombinasi dampak El Nino dan penerapan mandatori B50.
 
-⛈️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Badai petir, hujan 19.3 mm (peluang 100%), 24.5–30.6°C
-  Angin Barat Laut 8.4 km/jam (hembusan 22.7)
+🌦️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Hujan lokal ringan, hujan 4.6 mm (peluang 98%), 24.2–31.6°C
+  Angin Barat 13.2 km/jam (hembusan 31)
   Prakiraan:
-  2026-12-09: 7.8 mm, 98%
-  2026-12-10: 5.2 mm, 94%
-  2026-12-11: 8.8 mm, 96%
+  2026-12-10: 13 mm, 96%
+  2026-12-11: 14.6 mm, 86%
+  2026-12-12: 8.2 mm, 86%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 1038.9 m3/s, stabil)
+  Banjir: Normal (debit 866 m3/s, turun)
   Karhutla: waspada — titik terdekat 42.4 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 48, Baik, berkabut tipis
+  Udara: AQI 54, Sedang, berkabut tipis
 
 📈 *Pasar:*
-  ▼ VOO (S&P 500): 662.89 (-1.48%)
-  ▼ QQQ (Nasdaq 100): 644.16 (-2.13%)
-  ▼ VEU (World ex-US): 78.37 (-0.1%)
-  💱 USD/SGD: 1.2928
-  💱 USD/IDR: 18.375
-  💱 SGD/IDR: 14.215
+  ▼ VOO (S&P 500): 665.88 (-1.98%)
+  ▼ QQQ (Nasdaq 100): 649.73 (-3.03%)
+  ▼ VEU (World ex-US): 78.58 (-0.62%)
+  💱 USD/SGD: 1.2941
+  💱 USD/IDR: 18.385
+  💱 SGD/IDR: 14.208
 
 📰 *Berita sawit (Palm Pulse):*
-• Shanghai — Ministry of Foreign Affairs Malaysia
-• Kebun Plasma Harus Sejahterakan Petani, BPDP Soroti Distribusi Manfaat Ekonomi - sawitsetara.co — Google News · Perkebunan (Bahasa)
-• Merangkak Naik, Harga TBS Sawit Plasma Riau Periode Ini Dibeli Rp3.581,17/kg - elaeis.co — Google News · Pasar (Bahasa)
-• Palm Oil’s Role in Algeria’s Bakery and Confectionery Industries — MPOC
-• Palm Oil Prices Could Dip Below RM4,200 — BusinessToday Malaysia
-• BPDP Buka Peluang Pendanaan Riset dan Startup Kampus untuk Dukung Smart Plantation — InfoSAWIT
-• Percepat Peremajaan agar Indonesia Tetap Jadi Juara Minyak Nabati — GAPKI (Bahasa)
-• Guatemala National Interpretation Public Consultation: 8 December 2026 – 7 February 2027 — RSPO
+• Palm Oil Prices Ease in Malaysia, 9 Dec 2026 — CMB News
+• PKS Tanpa Kebun Melawan Stigma, APIPTARA Resmi Berdiri, Bantah Tak Berkontribusi ke Negara dan Bidik 60 Persen Kemitraan Petani Swadaya - BukaMata.Co — Google News · Perkebunan (Bahasa)
+• Sukses Biodiesel Perlu Diimbangi Daya Saing Ekspor — GAPKI (Bahasa)
+• Dihimpit Dampak El Nino dan Mandatori B50, GAPKI Proyeksikan Ekspor Sawit Indonesia Menyusut 12,27 Persen pada 2027 — Sawit Indonesia
+• Sadino: Kepastian Perpanjangan HGU Jadi Kunci Keberlanjutan Ekosistem Sawit — GAPKI (Bahasa)
+• Penetapan Kawasan Hutan Perlu Menghormati Hak atas Tanah yang Sudah Ada — GAPKI (Bahasa)
+• BPJS Ketenagakerjaan Gandeng Koperasi Karyawan untuk Perluas Perlindungan Pekerja Sawit — InfoSAWIT
+• AKPSI Dorong Daerah Penghasil Sawit Terima DBH Lebih Proporsional — InfoSAWIT
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
