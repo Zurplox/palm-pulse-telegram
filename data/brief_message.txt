@@ -1,56 +1,57 @@
-📰 *BRIEF PAGI* — 09 Des 2026
+📰 *BRIEF PAGI* — 10 Des 2026
 
 🧠 *Ringkasan:*
-**Keputusan Kebun Hari Ini:**
-* **Panen & Angkut:** Maksimalkan panen dan angkut TBS hari ini memanfaatkan kenaikan harga (Swadaya Rp3.225/kg, Plasma Rp2.011/kg) serta kondisi debit air yang normal/turun (866 m³/s).
-* **Logistik Angkutan:** Percepat pengiriman sebelum jalur kebun terganggu curah hujan yang diprakirakan meningkat tajam pada 10–11 Desember (13–14,6 mm).
-* **Pemupukan:** Tunda pemupukan tabur karena peluang hujan mencapai 98% hari ini dan kian lebat esok hari, berisiko tinggi tercuci.
-* **Keamanan/Operasional:** Siagakan tim kebun terhadap karhutla menyusul status waspada titik api terdekat (42,4 km di Pangkalan Kerinci) dan udara berkabut tipis.
+Berikut brief pagi Anda hari ini:
 
-**Sentimen Pasar:** 
-Bearish; harga CPO global tertekan ke level terendah 9 bulan diiringi kejatuhan tajam bursa saham (VOO -1,98%, QQQ -3,03%) dan USD/IDR di posisi Rp18.385.
+**Keputusan Kebun Hari Ini:**
+* **Panen & Angkut:** Segera optimalkan panen dan pengiriman TBS; harga Riau menguat mengakhiri tren penurunan (Swadaya Rp3.088/kg, Plasma Rp2.148/kg, Umum Rp3.410/kg).
+* **Pemupukan:** Tunda pemupukan akibat badai petir dan curah hujan tinggi yang diprediksi berlanjut hingga 13 Desember (7,3–9,2 mm, peluang hingga 98%).
+* **Operasional Lapangan:** Waspadai Karhutla karena titik api terdeteksi 42,4 km di Pangkalan Kerinci; akses angkut relatif aman sebab kondisi banjir normal dengan debit air yang menurun.
+
+**Sentimen Pasar:**
+Pasar saham global melemah (VOO -1,93%, QQQ -1,89%) ditengah rekor stok CPO Malaysia (3,7 juta ton), meski terimbangi penguatan harga TBS Riau dan nilai tukar USD/IDR di 18.365.
 
 🌴 *Harga TBS Riau (2026-12-09 s/d 2026-12-15)*
-  Plasma: Rp2.011/kg (naik Rp68)
-  Swadaya: Rp3.225/kg (naik Rp70)
+  Plasma: Rp2.148/kg (naik Rp68)
+  Swadaya: Rp3.088/kg (naik Rp70)
   Umum: Rp3.410/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Industri kelapa sawit global dan domestik menghadapi dinamika harga yang melemah, tantangan iklim, serta pergeseran kebijakan strategis yang memengaruhi volume ekspor dan produksi CPO.
-• Di Indonesia, fokus utama tertuju pada kesiapan menghadapi mandatori B50, penurunan proyeksi ekspor serta produksi akibat El Nino, dan peresmian asosiasi baru untuk Pabrik Kelapa Sawit Tanpa Kebun atau APIPTARA.
-• Pasar Malaysia mencatat penurunan harga FCPO ke level terendah dalam sembilan bulan terakhir yang dipicu oleh pelemahan harga minyak mentah dan bursa Dalian, di tengah pembersihan nama eksportir dari tuduhan kesalahan pelabelan oleh MPOB.
-• GAPKI memproyeksikan produksi sawit nasional pada tahun 2027 turun sekitar dua juta ton atau 3,11 persen menjadi 59,87 juta ton, sementara volume ekspor diperkirakan menyusut 12,27 persen akibat kombinasi dampak El Nino dan penerapan mandatori B50.
+• Stok minyak sawit Malaysia pada bulan November naik 2,17 persen menjadi 3,7 juta ton, yang merupakan rekor tertinggi baru akibat pelemahan ekspor.
+• Indonesia dan Malaysia melalui CPOPC bersepakat membentuk satgas EUDR untuk mendesak pengakuan Uni Eropa terhadap standar keberlanjutan ISPO dan MSPO.
+• Harga TBS di Riau kembali menguat mengakhiri tren penurunan, sementara pemerintah dan korporasi memacu penguatan koperasi untuk mengatasi ketertinggalan produktivitas kebun rakyat.
+• Harga TBS sawit swadaya dan mitra plasma di Provinsi Riau periode 9–15 Desember 2026 menguat dan berhasil mengakhiri tren penurunan.
 
-🌦️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal ringan, hujan 4.6 mm (peluang 98%), 24.2–31.6°C
-  Angin Barat 13.2 km/jam (hembusan 31)
+⛈️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Badai petir, hujan 7.8 mm (peluang 100%), 24.4–31.5°C
+  Angin Selatan 6.4 km/jam (hembusan 24.8)
   Prakiraan:
-  2026-12-10: 13 mm, 96%
-  2026-12-11: 14.6 mm, 86%
-  2026-12-12: 8.2 mm, 86%
+  2026-12-11: 7.3 mm, 86%
+  2026-12-12: 9.2 mm, 94%
+  2026-12-13: 8.8 mm, 98%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 866 m3/s, turun)
+  Banjir: Normal (debit 844.3 m3/s, turun)
   Karhutla: waspada — titik terdekat 42.4 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 54, Sedang, berkabut tipis
+  Udara: AQI 56, Sedang, cerah
 
 📈 *Pasar:*
-  ▼ VOO (S&P 500): 665.88 (-1.98%)
-  ▼ QQQ (Nasdaq 100): 649.73 (-3.03%)
-  ▼ VEU (World ex-US): 78.58 (-0.62%)
-  💱 USD/SGD: 1.2941
-  💱 USD/IDR: 18.385
-  💱 SGD/IDR: 14.208
+  ▼ VOO (S&P 500): 666.08 (-1.93%)
+  ▼ QQQ (Nasdaq 100): 653.69 (-1.89%)
+  ▼ VEU (World ex-US): 78.98 (-0.48%)
+  💱 USD/SGD: 1.2924
+  💱 USD/IDR: 18.365
+  💱 SGD/IDR: 14.217
 
 📰 *Berita sawit (Palm Pulse):*
-• Palm Oil Prices Ease in Malaysia, 9 Dec 2026 — CMB News
-• PKS Tanpa Kebun Melawan Stigma, APIPTARA Resmi Berdiri, Bantah Tak Berkontribusi ke Negara dan Bidik 60 Persen Kemitraan Petani Swadaya - BukaMata.Co — Google News · Perkebunan (Bahasa)
-• Sukses Biodiesel Perlu Diimbangi Daya Saing Ekspor — GAPKI (Bahasa)
-• Dihimpit Dampak El Nino dan Mandatori B50, GAPKI Proyeksikan Ekspor Sawit Indonesia Menyusut 12,27 Persen pada 2027 — Sawit Indonesia
-• Sadino: Kepastian Perpanjangan HGU Jadi Kunci Keberlanjutan Ekosistem Sawit — GAPKI (Bahasa)
-• Penetapan Kawasan Hutan Perlu Menghormati Hak atas Tanah yang Sudah Ada — GAPKI (Bahasa)
-• BPJS Ketenagakerjaan Gandeng Koperasi Karyawan untuk Perluas Perlindungan Pekerja Sawit — InfoSAWIT
-• AKPSI Dorong Daerah Penghasil Sawit Terima DBH Lebih Proporsional — InfoSAWIT
+• Terpukau Model Koperasi Sawit Rakyat di Kampar Riau, Delegasi Papua Nugini Siap Replikasi Sistem KUD Sawit Jaya untuk Berdayakan Petani Adat — Sawit Indonesia
+• Indonesia, Malaysia Push CPOPC Global Palm Standards, EUDR Task Force — GAPKI
+• RDP dengan Komite IV DPD RI, BPDP Paparkan Capaian Program Hulu–Hilir dan Dorong Pemerataan Dukungan Sawit, Kelapa, hingga Kakao ke Berbagai Daerah — Sawit Indonesia
+• Palm Oil Prices Fall in Malaysia, 10 Dec 2026 — CMB News
+• Akhiri Tren Penurunan, Harga TBS Sawit Swadaya dan Mitra Plasma di Riau Kompak Menguat pada Periode 9–15 Desember 2026 — Sawit Indonesia
+• Hilirisasi Sawit, Kelapa, dan Kakao Terancam Jika Masalah Hulu Tak Dibenahi — Sawit Indonesia
+• Palm Oil Prices Rise in Malaysia, 10 Dec 2026 — CMB News
+• Stok Minyak Sawit Malaysia November Kembali Catatkan Rekor, Saat Ekspor Melemah - kontan.co.id — Google News · Malaysia (Bahasa)
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
