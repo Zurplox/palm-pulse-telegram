@@ -1,36 +1,35 @@
-📰 *BRIEF PAGI* — 12 Des 2026
+📰 *BRIEF PAGI* — 13 Des 2026
 
 🧠 *Ringkasan:*
-**Keputusan Kebun Hari Ini:**
-* **Pemupukan:** Tunda pemupukan hari ini; potensi badai petir dan hujan lebat 26,1 mm (peluang 100%) berisiko tinggi mencuci pupuk.
-* **Panen:** Percepat panen pagi ini guna memanfaatkan kenaikan harga TBS Riau (Swadaya naik ke Rp3.088/kg, Plasma ke Rp2.421/kg) sebelum cuaca memburuk.
-* **Pengangkutan:** Segerakan angkut TBS ke pabrik selagi debit banjir normal-stabil (786 m³/s), antisipasi jalan licin mengingat hujan berlanjut hingga 15 Desember.
+* **Panen & Angkut:** Lanjutkan operasional normal; cuaca hujan sedang (7.3–19.2 mm) dan debit air banjir stabil (normal 780.6 m3/s). Karhutla aman (terjauh 109.7 km di Dumai).
+* **Harga & Pasar:** Harga TBS Riau naik (Swadaya Rp3.088/kg, Plasma Rp2.558/kg). CPO fisik dan Rotterdam menguat meski FCPO Malaysia tertekan mingguan akibat stok naik.
+* **Keputusan Kebun:** Manfaatkan tren kenaikan harga dan pertimbangkan adopsi AI untuk efisiensi kebun (prediksi produksi dan deteksi buah matang) guna mengantisipasi tekanan produktivitas 2027.
 
-**Sentimen Pasar:** Ekuitas global anjlok dan stok sawit Malaysia-China membengkak, namun harga fisik domestik (KPBN Rp14.800/kg) dan Rotterdam terpantau menguat terbatas.
+Sentimen Pasar: Mixed (CPO fisik menguat & harga TBS naik, namun berjangka Malaysia tertekan stok & pasar global terkoreksi).
 
 🌴 *Harga TBS Riau (2026-12-09 s/d 2026-12-15)*
-  Plasma: Rp2.421/kg (naik Rp68)
+  Plasma: Rp2.558/kg (naik Rp68)
   Swadaya: Rp3.088/kg (naik Rp70)
   Umum: Rp3.410/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Pasar CPO global saat ini menghadapi tekanan akibat tingginya stok minyak sawit di Malaysia serta melonjaknya persediaan minyak nabati di China, meskipun harga di pasar fisik sempat menunjukkan penguatan terbatas.
-• Pemerintah Indonesia memperketat tata kelola industri melalui rencana penertiban 6 juta hektare lahan sawit, percepatan hilirisasi, serta pembahasan RUU Komoditas Strategis.
-• Kalangan analis memperkirakan tekanan harga akibat melimpahnya stok bersifat sementara dan berpotensi membaik pada kuartal pertama tahun 2027 seiring merosotnya persediaan.
-• Pemerintah menegaskan komitmen untuk menertibkan 6 juta hektare lahan sawit dan mempercepat program hilirisasi guna memperkuat kedaulatan ekonomi nasional.
+• Industri kelapa sawit global menghadapi dinamika harga yang bervariasi, di mana harga CPO di bursa fisik Indonesia dan Rotterdam menguat, sementara kontrak berjangka FCPO di Malaysia sempat mengalami tekanan mingguan akibat kenaikan stok.
+• Berbagai perkembangan kebijakan dan inovasi teknologi turut mewarnai sektor hulu dan hilir, mulai dari perundingan dagang internasional, pembahasan regulasi PSR, hingga penerapan kecerdasan buatan untuk efisiensi operasional kebun.
+• Agrinas Palma dan Kementerian Pertanian sedang membahas alternatif regulasi PSR untuk lahan kelolaan negara guna mempercepat peremajaan kebun sawit rakyat.
+• GAPKI Sumatra Utara mengingatkan para pelaku usaha agar mengajukan perpanjangan HGU lebih awal agar hak atas tanah tidak gugur dan kembali dikuasai negara, serta mendukung RUU Komoditas Strategis dengan catatan khusus terkait peran BUMN ekspor.
 
-⛈️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Badai petir, hujan 26.1 mm (peluang 100%), 24.6–28.5°C
-  Angin Timur Laut 7.5 km/jam (hembusan 21.6)
+🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Hujan lokal sedang, hujan 7.3 mm (peluang 96%), 24.6–30.7°C
+  Angin Timur Laut 11.6 km/jam (hembusan 27)
   Prakiraan:
-  2026-12-13: 6.2 mm, 92%
-  2026-12-14: 16.9 mm, 100%
-  2026-12-15: 2.8 mm, 96%
+  2026-12-14: 9.3 mm, 97%
+  2026-12-15: 10.2 mm, 94%
+  2026-12-16: 19.2 mm, 100%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 786 m3/s, stabil)
+  Banjir: Normal (debit 780.6 m3/s, stabil)
   Karhutla: aman — titik terdekat 109.7 km barat laut (Dumai Timur, Riau)
-  Udara: AQI 40, Baik, cerah
+  Udara: AQI 25, Baik, cerah
 
 📈 *Pasar:*
   ▼ VOO (S&P 500): 648.43 (-3.13%)
@@ -41,14 +40,14 @@
   💱 SGD/IDR: 14.111
 
 📰 *Berita sawit (Palm Pulse):*
-• Rakercab GAPKI Sumut: Ajukan Perpanjangan HGU Lebih Awal agar Hak Tidak Gugur — GAPKI (Bahasa)
-• Harga CPO KPBN Inacom Jumat 11 Desember 2026 Naik Rp200 Jadi Rp14.800/kg, CPO Rotterdam Menguat US$25–30/ton - Agricom.id — Google News · Pasar (Bahasa)
-• GAPKI Dukung RUU Komoditas Strategis, Usulkan BUMN Ekspor sebagai Perantara Tunggal — GAPKI (Bahasa)
-• Pemerintah Tegaskan Penertiban 6 Juta Hektare Lahan Sawit, Hilirisasi Jadi Agenda Strategis — InfoSAWIT
-• Stok Sawit Malaysia Naik, Harga CPO Tertekan - Demokratis.co.id — Google News · Malaysia (Bahasa)
-• Harga CPO Tak Kompak, Stok Membengkak - investor.id — Google News · Malaysia (Bahasa)
-• DBH Sawit Turun 74,7% dalam Dua Tahun, Gubernur Kaltim Desak Pemerintah Pusat Evaluasi Alokasi — InfoSAWIT
-• Stok Minyak Nabati China Melonjak 24%, Permintaan Impor Berpotensi Tertekan — InfoSAWIT
+• CGS Maintains Overweight On Plantation, Sees Supply Tightening Amid El Nino — BusinessToday Malaysia
+• Harga CPO Malaysia Catat Kenaikan Tipis 11 Desember 2026 - Limapagi — Google News · Malaysia (Bahasa)
+• Agrinas Palma dan Kementan Bahas Alternatif Regulasi PSR di Lahan Kelolaan Negara - HaiSawit — Google News · Perkebunan (Bahasa)
+• AI Mulai Ubah Cara Kerja Perkebunan Sawit, Prediksi Produksi hingga Deteksi Buah Matang — InfoSAWIT
+• Indonesia dan Uruguay Mulai Perundingan I-U CEPA, Sawit Masuk Produk Ekspor Potensial ke Amerika Latin — InfoSAWIT
+• Emiten Sawit Hadapi Tekanan Produktivitas pada 2027 - Demokratis.co.id — Google News · Kebijakan (Bahasa)
+• Riding waves of uncertainty: Malaysia's palm oil, rubber industries stay resilient in 2026 — NST Online
+• Malaysian palm oil futures post second weekly loss — Business Recorder
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
