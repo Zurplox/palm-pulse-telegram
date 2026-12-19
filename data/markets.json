@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-18T01:49+00:00",
+ "updated": "2026-12-19T01:44+00:00",
  "tickers": [
   {
    "label": "VOO (S&P 500)",
-   "last": 660.95,
-   "pct": 2.2
+   "last": 670.7,
+   "pct": 3.43
   },
   {
    "label": "QQQ (Nasdaq 100)",
-   "last": 667.39,
-   "pct": 5.5
+   "last": 677.9,
+   "pct": 5.83
   },
   {
    "label": "VEU (World ex-US)",
-   "last": 76.8,
-   "pct": 0.47
+   "last": 75.38,
+   "pct": -1.52
   }
  ],
  "fx": [
   {
    "pair": "USD/SGD",
-   "rate": 1.3009
+   "rate": 1.3024
   },
   {
    "pair": "USD/IDR",
-   "rate": 18324.0
+   "rate": 18355.0
   },
   {
    "pair": "SGD/IDR",
-   "rate": 14090.115
+   "rate": 14090.981
   }
  ]
 }

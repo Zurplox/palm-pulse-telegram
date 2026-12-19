@@ -1,53 +1,55 @@
-📰 *BRIEF PAGI* — 18 Des 2026
+📰 *BRIEF PAGI* — 19 Des 2026
 
 🧠 *Ringkasan:*
-* **Panen & Angkut:** Waspada hujan sedang (14.7 mm, peluang 93%) di kebun hari ini hingga 20 Desember (curah hujan naik hingga 23.6 mm); perhatikan kondisi jalan angkut dan debit air sungai yang naik (normal 806.2 m3/s).
-* **Pemupukan:** Tunda pemupukan jika hujan lebat turun agar tidak susut tersapu air.
-* **Harga & Pasar:** Harga TBS Riau naik (Plasma Rp4.337/kg, Swadaya Rp3.217/kg); CPO KPBN melesat dan Bursa Malaysia menguat didorong kenaikan harga minyak kedelai.
-* **Risiko:** Karhutla siaga dengan titik terdekat 42.4 km di Pangkalan Kerinci, Riau.
+**Keputusan Kebun Hari Ini:**
+* **Harga TBS Naik:** Plasma naik ke Rp5.037/kg (+Rp350) dan Swadaya Rp3.217/kg (+Rp57); maksimalkan kuota panen untuk memanfaatkan momentum harga.
+* **Tunda Pemupukan:** Batalkan aplikasi pupuk karena potensi hujan lebat 100% (21,9 mm hari ini dan 32,7 mm besok) agar pupuk tidak tercuci (*leaching*).
+* **Percepat Angkut TBS:** Segera evakuasi TBS ke PKS sebelum akses jalan kebun rusak, mengingat tren kenaikan debit air/risiko banjir (989,8 m³/s).
+* **K3/Panen Lapangan:** Waspadai aktivitas panen terhadap bahaya badai petir dan hembusan angin hingga 26,6 km/jam; risiko karhutla nihil/aman.
 
-Sentimen pasar: Bullish (harga TBS, CPO KPBN, dan bursa sawit/minyak nabati menguat).
+**Sentimen Pasar:**
+Harga CPO global dan bursa saham AS menguat signifikan, meski dibayangi anjloknya ekspor sawit RI Oktober (-34,80%) dan tekanan kurs USD/IDR di 18.355.
 
 🌴 *Harga TBS Riau (2026-12-18 s/d 2026-12-24)*
-  Plasma: Rp4.337/kg (naik Rp350)
+  Plasma: Rp5.037/kg (naik Rp350)
   Swadaya: Rp3.217/kg (naik Rp57)
 
 🧭 *Ringkasan Palm Pulse:*
-• Edisi hari ini memuat 18 berita kelapa sawit: 9 dari Indonesia, 5 dari Malaysia dan 4 berita global.
-• Malaysia’s Palm Biomass: Powering the Next Generation of Sustainable Aviation Fuel
-• HIP Biodiesel Desember 2026 Ditetapkan Rp14.043 per Liter, Belum Termasuk Ongkos Angkut
-• 62 Personel TNI Siap Bertugas, Agrinas Palma Nusantara Tutup Pelatihan Calon Asisten Keamanan di Tanah Bumbu
+• Industri sawit global dan regional menghadapi dinamika harga yang menguat di bursa berjangka, tetapi di sisi lain diwarnai tekanan ekspor dan tantangan tata kelola di tingkat lokal.
+• Penguatan harga minyak sawit dipengaruhi oleh kenaikan harga minyak nabati substitusi seperti minyak kedelai di pasar internasional.
+• Perkembangan kebijakan berfokus pada dorongan sertifikasi legalitas, regulasi global, serta inovasi teknologi dan pemanfaatan biomassa untuk energi terbarukan.
+• Kinerja ekspor produk kelapa sawit Indonesia mengalami anjlok sebesar 34,80 persen pada Oktober 2026 akibat merosotnya pengiriman ke negara tujuan utama seperti India dan China.
 
-🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 14.7 mm (peluang 93%), 24.1–30°C
-  Angin Timur Laut 8.6 km/jam (hembusan 18.4)
+⛈️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Badai petir, hujan 21.9 mm (peluang 100%), 24.6–28.9°C
+  Angin Timur Laut 8.7 km/jam (hembusan 26.6)
   Prakiraan:
-  2026-12-19: 20.5 mm, 100%
-  2026-12-20: 23.6 mm, 94%
-  2026-12-21: 6.9 mm, 81%
+  2026-12-20: 32.7 mm, 98%
+  2026-12-21: 21 mm, 94%
+  2026-12-22: 6.8 mm, 80%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 806.2 m3/s, naik)
-  Karhutla: waspada — titik terdekat 42.4 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 23, Baik, cerah
+  Banjir: Agak tinggi (debit 989.8 m3/s, naik)
+  Karhutla: aman — titik terdekat 161 km barat laut (Bangko Pusako, Riau)
+  Udara: AQI 25, Baik, cerah
 
 📈 *Pasar:*
-  ▲ VOO (S&P 500): 660.95 (+2.2%)
-  ▲ QQQ (Nasdaq 100): 667.39 (+5.5%)
-  ▲ VEU (World ex-US): 76.80 (+0.47%)
-  💱 USD/SGD: 1.3009
-  💱 USD/IDR: 18.324
-  💱 SGD/IDR: 14.090
+  ▲ VOO (S&P 500): 670.70 (+3.43%)
+  ▲ QQQ (Nasdaq 100): 677.90 (+5.83%)
+  ▼ VEU (World ex-US): 75.38 (-1.52%)
+  💱 USD/SGD: 1.3024
+  💱 USD/IDR: 18.355
+  💱 SGD/IDR: 14.091
 
 📰 *Berita sawit (Palm Pulse):*
-• Malaysia’s Palm Biomass: Powering the Next Generation of Sustainable Aviation Fuel — MPOC
-• HIP Biodiesel Desember 2026 Ditetapkan Rp14.043 per Liter, Belum Termasuk Ongkos Angkut — InfoSAWIT
-• 62 Personel TNI Siap Bertugas, Agrinas Palma Nusantara Tutup Pelatihan Calon Asisten Keamanan di Tanah Bumbu — InfoSAWIT
-• Harga TBS Sawit Jambi Periode 18–24 Desember 2026 Naik Rp57,07 per Kg, Umur 10–20 Tahun Jadi Rp3.587,41 — InfoSAWIT
-• Harga CPO KPBN Inacom Melesat Pada Kamis (17/12/2026), Perdagangan Minyak Sawit di Bursa Malaysia Masih Menguat — InfoSAWIT
-• CPO Futures End Higher Tracking Stronger Soybean Oil Prices - BernamaBiz — Google News · Market
-• Sertifikasi ISPO Pekebun Sawit Baru 2,9%, Kementan Dorong Percepatan — Ecobiz Asia
-• Malaysian palm oil prices continue to rise - УкрАгроКонсалт — Google News · Malaysia
+• Pemerintah Kabupaten Musi Banyuasin — Pemerintah Kabupaten Musi Banyuasin
+• Ekspor Sawit Indonesia Oktober 2026 Anjlok 34,80%, Pengiriman ke India dan China Merosot Tajam — InfoSAWIT
+• Harga CPO KPBN Inacom Naik Pada Jumat (18/12/2026), Perdagangan Minyak Sawit di Bursa Malaysia Masih Masih Menguat — InfoSAWIT
+• GAPKI Dorong Kampanye Positif Sawit dan Diplomasi Proaktif Hadapi Regulasi Global - HaiSawit — Google News · Perkebunan (Bahasa)
+• Malaysian palm oil prices post biggest weekly gain in over nine months - УкрАгроКонсалт — Google News · Malaysia
+• Harga TBS Sawit Bangka Belitung Tercatat Turun Periode 16-31 Desember 2026 - sawitsetara.co — Google News · Perkebunan (Bahasa)
+• Palm Oil Prices Rise in Malaysia, 18 Dec 2026 — CMB News
+• PKS Menunggak Pembayaran TBS Lebih dari Sebulan, Petani Sawit Luwu Utara Meradang - sawitsetara.co — Google News · Bahasa
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
