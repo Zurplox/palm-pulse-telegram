@@ -1,53 +1,54 @@
-📰 *BRIEF PAGI* — 20 Des 2026
+📰 *BRIEF PAGI* — 21 Des 2026
 
 🧠 *Ringkasan:*
-* **Harga TBS Riau Naik:** Plasma Rp5.337/kg (+Rp150) dan Swadaya Rp3.217/kg (+Rp57); lelang CPO KPBN Inacom menguat ke Rp15.600/kg.
-* **Operasional Panen & Angkut Waspada:** Potensi hujan sedang (22 mm) dan debit banjir naik (1058.2 m3/s, agak tinggi); atur jadwal angkut buah agar tidak terhambat.
-* **Pemupukan:** Kondisi basah akibat hujan lokal perlu diperhatikan untuk efisiensi aplikasi pupuk.
-* **Karhutla:** Aman, titik terdekat 103,3 km (Bathin Solapan); kualitas udara baik (AQI 26).
+**Keputusan Kebun Hari Ini:**
+* **Panen:** Maksimalkan pemanenan segera untuk menangkap momentum kenaikan harga TBS Riau (Plasma Rp5.511/kg, Swadaya Rp3.217/kg).
+* **Angkut:** Percepat pengangkutan TBS keluar kebun hari ini sebelum akses terganggu status banjir tinggi (debit air naik 1.287,2 m³/s) dan lonjakan hujan lebat besok (17,3 mm, peluang 90%).
+* **Pemupukan:** Tunda pemupukan; curah hujan lokal sedang (6,9 mm) dan prakiraan hujan tinggi beruntun (peluang 90%–97% hingga 24 Desember) berisiko mencuci pupuk.
 
-Sentimen Pasar: Mixed (Harga lelang domestik menguat, namun CPO berjangka global berfluktuasi melemah).
+**Sentimen Pasar:**
+Bursa AS menguat tajam (VOO +3,43%, QQQ +5,83%) dan program B40/B50 memperkuat posisi tawar CPO, meski terbayang kenaikan stok domestik (2,503 juta ton) serta tekanan kurs USD/IDR (18.355).
 
 🌴 *Harga TBS Riau (2026-12-16 s/d 2026-12-22)*
-  Plasma: Rp5.337/kg (naik Rp150)
+  Plasma: Rp5.511/kg (naik Rp150)
   Swadaya: Rp3.217/kg (naik Rp57)
 
 🧭 *Ringkasan Palm Pulse:*
-• Pergerakan harga CPO dan FCPO menunjukkan dinamika yang beragam di mana harga lelang fisik domestik terpantau menguat, sementara kontrak berjangka di bursa berfluktuasi melemah akibat sentimen pasar global.
-• Fokus industri sawit saat ini mencakup pergeseran kebijakan domestik dari pangan ke energi seperti B40 dan B50, penguatan kelembagaan melalui usulan kementerian khusus, serta peningkatan kompetensi SDM melalui sertifikasi LSP PROSAI.
-• Berdasarkan data yang tersedia, harga lelang CPO KPBN Inacom pada Jumat, 18 Desember 2026, tercatat menguat ke posisi Rp15.600 per kilogram, sejalan dengan lonjakan harga OLE Rotterdam.
-• Indonesia Planters Society mengusulkan pembentukan kementerian khusus kelapa sawit agar pemerintah dapat lebih serius melindungi dan mengurus industri sawit nasional secara komprehensif.
+• Industri kelapa sawit global menghadapi dinamika yang kompleks, mulai dari dominasi lahan di tingkat regional, perdebatan kebijakan domestik, hingga sengketa perdagangan internasional yang melibatkan dugaan pemalsuan dokumen muatan CPO.
+• Kebijakan energi seperti program B40 dan B50 terus menjadi instrumen penting untuk mengubah posisi tawar CPO di pasar global sekaligus mengalihkan sebagian fungsi dari pangan ke energi.
+• Tantangan kepatuhan global seperti EUDR direspons pemerintah Indonesia dengan memperkuat ketertelusuran dan pemulihan kebun sawit rakyat demi mengamankan pasar ekspor.
+• Berdasarkan data resmi, stok minyak sawit Indonesia pada Oktober 2026 tercatat naik menjadi 2,503 juta ton seiring dengan pertumbuhan produksi yang mencapai 8,71 persen.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 22 mm (peluang 97%), 23.9–29.1°C
-  Angin Utara 8.2 km/jam (hembusan 20.9)
+  Hujan lokal sedang, hujan 6.9 mm (peluang 65%), 24–30.7°C
+  Angin Barat Laut 11.9 km/jam (hembusan 28.4)
   Prakiraan:
-  2026-12-21: 13.6 mm, 74%
-  2026-12-22: 7.7 mm, 86%
-  2026-12-23: 17.4 mm, 91%
+  2026-12-22: 17.3 mm, 90%
+  2026-12-23: 9.5 mm, 97%
+  2026-12-24: 8.3 mm, 94%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Agak tinggi (debit 1058.2 m3/s, naik)
+  Banjir: Tinggi (debit 1287.2 m3/s, naik)
   Karhutla: aman — titik terdekat 103.3 km barat laut (Bathin Solapan, Riau)
-  Udara: AQI 26, Baik, cerah
+  Udara: AQI 20, Baik, cerah
 
 📈 *Pasar:*
   ▲ VOO (S&P 500): 670.70 (+3.43%)
   ▲ QQQ (Nasdaq 100): 677.90 (+5.83%)
   ▼ VEU (World ex-US): 75.38 (-1.52%)
-  💱 USD/SGD: 1.3024
-  💱 USD/IDR: 18.405
-  💱 SGD/IDR: 14.091
+  💱 USD/SGD: 1.3016
+  💱 USD/IDR: 18.355
+  💱 SGD/IDR: 14.102
 
 📰 *Berita sawit (Palm Pulse):*
-• CPO Futures To Trade Sideways With Downward Bias Next Week - BernamaBiz — Google News · Market
-• Harga CPO KPBN Inacom Jumat (18/12) Menguat Jadi Rp15.600/kg, Harga OLE Rotterdam Ikut Melonjak - Agricom.id — Google News · Pasar (Bahasa)
-• Pemerintah Kabupaten Musi Banyuasin — Pemerintah Kabupaten Musi Banyuasin
-• Malaysian palm oil futures lower — Business Recorder
-• From Food to Fuel: Indonesia’s Palm Oil Pivot and India’s Edible Oil Security - orfonline.org — Google News · Policy
-• IPS Usulkan Kementerian Khusus Kelapa Sawit, Pemerintah Diminta Lebih Serius Lindungi Industri Sawit Nasional — InfoSAWIT
-• Statistics: Oil palm accounts for over 90 pct of Sarawak’s agricultural land — Borneo Post
-• Mohammad Abdul Ghani Ungkap Lima Kunci Sukses Berkarier di Industri Perkebunan Sawit — InfoSAWIT
+• DoSM: Oil palm accounts for over 90 pct of Sarawak’s agricultural land — Borneo Post
+• Implementasi B50: Bagaimana Biodiesel Mengubah Posisi Tawar CPO Indonesia di Pasar Global? - bataviapos.id — Google News · Kebijakan (Bahasa)
+• Shipping firm threatens court action over ‘ghost cargo’ blending of Indonesian palm oil at Port Klang - Yahoo — Google News · Malaysia
+• Prabowo Dorong Sawit Nasional, Dukungan Pemkab Muna Diuji ? Publik Menunggu Jawaban — Sultra Line
+• Shipping firm threatens legal action over alleged palm oil blending at Port Klang — The Sun Malaysia
+• Alleged mixing of palm oil: Shipping company to take matter to court — The Vibes
+• Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo - Malaysiakini — Google News · Malaysia
+• Malaysia targets Kazakhstan market to boost E&E, palm oil and agriculture exports — The Vibes
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/

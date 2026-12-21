@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:29+00:00",
+ "updated": "2026-12-21T01:37+00:00",
  "tickers": [
   {
    "label": "VOO (S&P 500)",
@@ -20,15 +20,15 @@
  "fx": [
   {
    "pair": "USD/SGD",
-   "rate": 1.3024
+   "rate": 1.3016
   },
   {
    "pair": "USD/IDR",
-   "rate": 18405.0
+   "rate": 18355.0
   },
   {
    "pair": "SGD/IDR",
-   "rate": 14090.981
+   "rate": 14102.184
   }
  ]
 }
