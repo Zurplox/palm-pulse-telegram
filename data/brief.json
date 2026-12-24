@@ -1,6 +1,6 @@
 {
- "title": "📰 *BRIEF PAGI* — 23 Des 2026",
- "ai_summary": "• **Panen & Angkut:** Waspadai potensi hambatan karena curah hujan tinggi (29,6 mm) dan status banjir agak tinggi (stabil di 1212,4 m³/s). Pastikan akses evakuasi buah aman.\n• **Harga & Penjualan:** Harga TBS melonjak (Plasma Rp2.277/kg, Swadaya Rp3.503/kg, bahkan Riau tembus Rp3.783/kg). Manfaatkan tren penguatan harga CPO global dan domestik ini.\n• **Operasional Kebun:** Karhutla aman (titik terdekat 64,2 km di Minas) dengan kualitas udara baik (AQI 40). Fokuskan tenaga pada efisiensi panen di tengah cuaca hujan.\n\nSentimen Pasar: Bullish (CPO dan TBS menguat didorong penurunan inventaris dan tren positif global).",
+ "title": "📰 *BRIEF PAGI* — 24 Des 2026",
+ "ai_summary": "**Keputusan Kebun Hari Ini:**\n• **Panen & Angkut:** Maksimalkan panen dan pengangkutan TBS hari ini sebelum curah hujan melonjak drastis hingga 30 mm pada 26–27 Desember (peluang hujan hingga 100%).\n• **Pemupukan:** Waspadai/tunda pemupukan akibat tingginya peluang hujan lokal (12,3 mm, peluang 96%) untuk mencegah risiko penyerapan tidak maksimal.\n• **Akses & Operasional:** Jalur angkut aman; status banjir normal (debit 1.193 m³/s stabil), karhutla aman, dan kualitas udara baik (AQI 25).\n• **Penjualan TBS:** Manfaatkan kenaikan harga TBS Riau yang naik Rp179/kg (Swadaya Rp3.503/kg, Plasma menembus Rp3.783/kg).\n\n**Sentimen Pasar:**\nSangat positif; pasar saham global melonjak tinggi (VOO +5,56%, QQQ +6,0%) dan harga CPO terus menguat dipicu penurunan inventaris serta dorongan program B50.",
  "news": [
   {
    "title": "Malaysian palm oil prices continue to rise on expectations of declining inventories - УкрАгроКонсалт",
@@ -44,36 +44,36 @@
   }
  ],
  "markets": {
-  "updated": "2026-12-23T02:58+00:00",
+  "updated": "2026-12-24T02:56+00:00",
   "tickers": [
    {
     "label": "VOO (S&P 500)",
-    "last": 669.94,
-    "pct": 5.83
+    "last": 675.39,
+    "pct": 5.56
    },
    {
     "label": "QQQ (Nasdaq 100)",
-    "last": 669.19,
-    "pct": 6.81
+    "last": 677.26,
+    "pct": 6.0
    },
    {
     "label": "VEU (World ex-US)",
-    "last": 75.93,
-    "pct": 1.5
+    "last": 76.36,
+    "pct": 1.53
    }
   ],
   "fx": [
    {
     "pair": "USD/SGD",
-    "rate": 1.3011
+    "rate": 1.2993
    },
    {
     "pair": "USD/IDR",
-    "rate": 18440.0
+    "rate": 18442.0
    },
    {
     "pair": "SGD/IDR",
-    "rate": 14177.497
+    "rate": 14194.037
    }
   ]
  },
@@ -142,237 +142,239 @@
   ]
  },
  "cuaca": {
-  "updated_at": "2026-12-23T08:06+08:00",
+  "updated_at": "2026-12-24T02:07+08:00",
   "farm_name": "Kebun Sawit (Rawang Air Putih)",
   "today": {
-   "date": "2026-12-23",
-   "precip": 29.6,
-   "prob": 100,
-   "tmax": 27.7,
-   "tmin": 23.8,
-   "humidity": 97,
-   "cloud": 98,
+   "date": "2026-12-24",
+   "precip": 12.3,
+   "prob": 96,
+   "tmax": 29.8,
+   "tmin": 23.9,
+   "humidity": 94,
+   "cloud": 86,
    "code": 81,
    "condition": "Hujan lokal sedang",
    "emoji": "🌧️",
-   "wind": 13.7,
-   "gust": 24.5,
+   "wind": 10.0,
+   "gust": 27.0,
    "wind_dir": "Barat Laut",
-   "wind_dir_deg": 330,
-   "precip_hours": 24.0,
+   "wind_dir_deg": 331,
+   "precip_hours": 20.0,
    "rain_windows": [
-    "03:00–07:00",
-    "08:00–24:00"
+    "00:00–06:00",
+    "10:00–14:00",
+    "15:00–18:00",
+    "22:00–24:00"
    ],
-   "sunrise": "06:08",
-   "sunset": "18:13",
+   "sunrise": "06:09",
+   "sunset": "18:14",
    "soil_moist": 42,
    "hourly": [
     {
      "t": "00:00",
-     "p": 0.1,
-     "prob": 44,
-     "rh": 93,
-     "cloud": 90,
+     "p": 0.4,
+     "prob": 87,
+     "rh": 99,
+     "cloud": 100,
      "code": 51
     },
     {
      "t": "01:00",
-     "p": 0.1,
-     "prob": 47,
-     "rh": 94,
-     "cloud": 99,
-     "code": 51
-    },
-    {
-     "t": "02:00",
-     "p": 0.1,
-     "prob": 54,
-     "rh": 95,
-     "cloud": 98,
-     "code": 51
-    },
-    {
-     "t": "03:00",
-     "p": 1.8,
-     "prob": 63,
-     "rh": 99,
-     "cloud": 99,
-     "code": 80
-    },
-    {
-     "t": "04:00",
-     "p": 1.2,
-     "prob": 71,
-     "rh": 99,
-     "cloud": 98,
-     "code": 55
-    },
-    {
-     "t": "05:00",
-     "p": 1.7,
-     "prob": 77,
+     "p": 0.7,
+     "prob": 84,
      "rh": 99,
      "cloud": 100,
-     "code": 80
-    },
-    {
-     "t": "06:00",
-     "p": 0.5,
-     "prob": 82,
-     "rh": 99,
-     "cloud": 99,
      "code": 53
     },
     {
-     "t": "07:00",
-     "p": 0.1,
-     "prob": 86,
-     "rh": 98,
-     "cloud": 99,
+     "t": "02:00",
+     "p": 1.8,
+     "prob": 82,
+     "rh": 99,
+     "cloud": 90,
+     "code": 80
+    },
+    {
+     "t": "03:00",
+     "p": 1.2,
+     "prob": 81,
+     "rh": 99,
+     "cloud": 75,
+     "code": 55
+    },
+    {
+     "t": "04:00",
+     "p": 0.2,
+     "prob": 80,
+     "rh": 99,
+     "cloud": 83,
      "code": 51
     },
     {
-     "t": "08:00",
+     "t": "05:00",
      "p": 0.2,
-     "prob": 89,
+     "prob": 78,
+     "rh": 99,
+     "cloud": 73,
+     "code": 51
+    },
+    {
+     "t": "06:00",
+     "p": 0.0,
+     "prob": 76,
+     "rh": 99,
+     "cloud": 74,
+     "code": 2
+    },
+    {
+     "t": "07:00",
+     "p": 0.0,
+     "prob": 73,
      "rh": 98,
-     "cloud": 100,
+     "cloud": 57,
+     "code": 2
+    },
+    {
+     "t": "08:00",
+     "p": 0.1,
+     "prob": 69,
+     "rh": 97,
+     "cloud": 47,
      "code": 51
     },
     {
      "t": "09:00",
-     "p": 1.1,
-     "prob": 90,
+     "p": 0.1,
+     "prob": 65,
      "rh": 95,
      "cloud": 100,
-     "code": 55
-    },
-    {
-     "t": "10:00",
-     "p": 1.2,
-     "prob": 92,
-     "rh": 96,
-     "cloud": 99,
-     "code": 55
-    },
-    {
-     "t": "11:00",
-     "p": 2.8,
-     "prob": 94,
-     "rh": 96,
-     "cloud": 100,
-     "code": 81
-    },
-    {
-     "t": "12:00",
-     "p": 2.6,
-     "prob": 96,
-     "rh": 96,
-     "cloud": 100,
-     "code": 81
-    },
-    {
-     "t": "13:00",
-     "p": 2.9,
-     "prob": 98,
-     "rh": 97,
-     "cloud": 100,
-     "code": 81
-    },
-    {
-     "t": "14:00",
-     "p": 0.9,
-     "prob": 99,
-     "rh": 96,
-     "cloud": 95,
-     "code": 53
-    },
-    {
-     "t": "15:00",
-     "p": 0.4,
-     "prob": 100,
-     "rh": 93,
-     "cloud": 99,
      "code": 51
     },
     {
-     "t": "16:00",
-     "p": 3.7,
-     "prob": 100,
-     "rh": 96,
+     "t": "10:00",
+     "p": 0.2,
+     "prob": 65,
+     "rh": 89,
      "cloud": 100,
+     "code": 51
+    },
+    {
+     "t": "11:00",
+     "p": 0.3,
+     "prob": 72,
+     "rh": 83,
+     "cloud": 100,
+     "code": 51
+    },
+    {
+     "t": "12:00",
+     "p": 0.3,
+     "prob": 82,
+     "rh": 81,
+     "cloud": 43,
+     "code": 51
+    },
+    {
+     "t": "13:00",
+     "p": 0.3,
+     "prob": 90,
+     "rh": 80,
+     "cloud": 77,
+     "code": 51
+    },
+    {
+     "t": "14:00",
+     "p": 0.1,
+     "prob": 94,
+     "rh": 75,
+     "cloud": 100,
+     "code": 51
+    },
+    {
+     "t": "15:00",
+     "p": 3.5,
+     "prob": 96,
+     "rh": 92,
+     "cloud": 98,
      "code": 81
     },
     {
-     "t": "17:00",
-     "p": 1.6,
-     "prob": 100,
-     "rh": 96,
-     "cloud": 100,
-     "code": 80
-    },
-    {
-     "t": "18:00",
-     "p": 1.6,
-     "prob": 99,
-     "rh": 98,
-     "cloud": 100,
-     "code": 80
-    },
-    {
-     "t": "19:00",
-     "p": 1.3,
-     "prob": 98,
-     "rh": 99,
-     "cloud": 99,
-     "code": 80
-    },
-    {
-     "t": "20:00",
-     "p": 1.2,
-     "prob": 97,
-     "rh": 99,
-     "cloud": 100,
-     "code": 55
-    },
-    {
-     "t": "21:00",
+     "t": "16:00",
      "p": 0.8,
-     "prob": 95,
-     "rh": 99,
-     "cloud": 99,
+     "prob": 96,
+     "rh": 96,
+     "cloud": 98,
      "code": 53
     },
     {
-     "t": "22:00",
-     "p": 1.1,
-     "prob": 92,
-     "rh": 99,
+     "t": "17:00",
+     "p": 0.3,
+     "prob": 94,
+     "rh": 95,
      "cloud": 95,
-     "code": 55
+     "code": 51
+    },
+    {
+     "t": "18:00",
+     "p": 0.1,
+     "prob": 90,
+     "rh": 97,
+     "cloud": 97,
+     "code": 51
+    },
+    {
+     "t": "19:00",
+     "p": 0.1,
+     "prob": 84,
+     "rh": 99,
+     "cloud": 96,
+     "code": 51
+    },
+    {
+     "t": "20:00",
+     "p": 0.0,
+     "prob": 73,
+     "rh": 98,
+     "cloud": 81,
+     "code": 3
+    },
+    {
+     "t": "21:00",
+     "p": 0.0,
+     "prob": 60,
+     "rh": 99,
+     "cloud": 94,
+     "code": 3
+    },
+    {
+     "t": "22:00",
+     "p": 0.9,
+     "prob": 51,
+     "rh": 95,
+     "cloud": 95,
+     "code": 53
     },
     {
      "t": "23:00",
-     "p": 0.6,
-     "prob": 86,
-     "rh": 99,
-     "cloud": 86,
+     "p": 0.7,
+     "prob": 49,
+     "rh": 98,
+     "cloud": 95,
      "code": 53
     }
    ]
   }
  },
  "lingkungan": {
-  "updated_at": "2026-12-23T08:07+08:00",
+  "updated_at": "2026-12-24T02:08+08:00",
   "flood": {
-   "river_discharge": 1212.4,
+   "river_discharge": 1193.0,
    "unit": "m3/s",
    "trend": "stabil",
-   "peak_next3": 1190.2,
-   "baseline": 989.8,
-   "ratio_pct": 122,
-   "status": "Agak tinggi",
+   "peak_next3": 1184.8,
+   "baseline": 1058.2,
+   "ratio_pct": 113,
+   "status": "Normal",
    "map": "https://sites.research.google/floods/l/0.816/101.966/9"
   },
   "fire": {
@@ -395,7 +397,7 @@
    "weather_risk": {
     "level": "rendah",
     "dry_streak": 0,
-    "humidity": 97
+    "humidity": 94
    },
    "sipongi": {
     "status": "tidak tersedia",
@@ -411,18 +413,18 @@
    "map_google": "https://www.google.com/maps?q=0.8471,101.39"
   },
   "air": {
-   "us_aqi": 40,
-   "pm2_5": 2.6,
-   "pm10": 2.8,
+   "us_aqi": 25,
+   "pm2_5": 1.5,
+   "pm10": 1.7,
    "category": "Baik",
    "color": "green",
-   "aod": 0.09,
+   "aod": 0.11,
    "dust": 0,
    "haze": "cerah",
    "haze_color": "green",
-   "uv": 0.2,
+   "uv": 0.0,
    "uv_cat": "rendah"
   }
  },
- "generated": "2026-12-23T02:58+00:00"
+ "generated": "2026-12-24T02:57+00:00"
 }
