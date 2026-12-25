@@ -1,14 +1,12 @@
-📰 *BRIEF PAGI* — 24 Des 2026
+📰 *BRIEF PAGI* — 25 Des 2026
 
 🧠 *Ringkasan:*
-**Keputusan Kebun Hari Ini:**
-• **Panen & Angkut:** Maksimalkan panen dan pengangkutan TBS hari ini sebelum curah hujan melonjak drastis hingga 30 mm pada 26–27 Desember (peluang hujan hingga 100%).
-• **Pemupukan:** Waspadai/tunda pemupukan akibat tingginya peluang hujan lokal (12,3 mm, peluang 96%) untuk mencegah risiko penyerapan tidak maksimal.
-• **Akses & Operasional:** Jalur angkut aman; status banjir normal (debit 1.193 m³/s stabil), karhutla aman, dan kualitas udara baik (AQI 25).
-• **Penjualan TBS:** Manfaatkan kenaikan harga TBS Riau yang naik Rp179/kg (Swadaya Rp3.503/kg, Plasma menembus Rp3.783/kg).
+• **Panen & Angkut:** Lanjutkan operasional normal; cuaca hujan ringan (6,9 mm) hingga lebat ke depan, status banjir normal dan stabil, serta udara bersih (AQI 24).
+• **Pemupukan:** Tunda atau sesuaikan jadwal karena prakiraan curah hujan tinggi (27-33 mm) pada 26–27 Desember untuk mencegah pupuk hanyut.
+• **Harga TBS:** Manfaatkan momentum kenaikan harga (TBS Riau naik Rp179; plasma Rp2.277/kg, swadaya Rp3.503/kg).
+• **Strategi:** Persiapan peremajaan kebun sawit rakyat untuk mendukung program B50 dan antisipasi biaya layanan ekspor CPO per 1 Januari 2027.
 
-**Sentimen Pasar:**
-Sangat positif; pasar saham global melonjak tinggi (VOO +5,56%, QQQ +6,0%) dan harga CPO terus menguat dipicu penurunan inventaris serta dorongan program B50.
+Sentimen Pasar: Bullish (penguatan harga CPO & TBS beruntun akibat penurunan inventaris dan kenaikan minyak saingan).
 
 🌴 *Harga TBS Riau (2026-12-23 s/d 2026-12-29)*
   Plasma: Rp2.277/kg (naik Rp179)
@@ -19,27 +17,28 @@ Sangat positif; pasar saham global melonjak tinggi (VOO +5,56%, QQQ +6,0%) dan h
 • Di tingkat domestik Indonesia, kenaikan harga CPO turut mendongkrak harga Tandan Buah Segar atau TBS pekebun plasma, salah satunya di Provinsi Riau yang menembus angka Rp3.783 per kilogram menjelang akhir tahun.
 • Kebijakan baru mulai diterapkan di Indonesia, di mana eksportir CPO akan dikenakan biaya layanan tambahan mulai 1 Januari 2027, sementara program peremajaan kebun didorong untuk memenuhi kebutuhan hilirisasi dan program B50.
 • PT Agrinas Palma Nusantara melalui Regional 7 Kalimantan Selatan telah melaksanakan sosialisasi pengelolaan kebun eks PT Kirana Chatulistiwa kepada warga di Tanah Bumbu.
+  (edisi Palm Pulse berumur 57 jam, feed belum diperbarui)
 
-🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 12.3 mm (peluang 96%), 23.9–29.8°C
-  Angin Barat Laut 10 km/jam (hembusan 27)
+🌦️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Hujan lokal ringan, hujan 6.9 mm (peluang 96%), 23.9–29.8°C
+  Angin Utara 12.2 km/jam (hembusan 25.9)
   Prakiraan:
-  2026-12-25: 15.1 mm, 98%
-  2026-12-26: 30 mm, 100%
-  2026-12-27: 28.6 mm, 100%
+  2026-12-26: 27.4 mm, 100%
+  2026-12-27: 33.5 mm, 100%
+  2026-12-28: 13.5 mm, 96%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 1193 m3/s, stabil)
+  Banjir: Normal (debit 1131.4 m3/s, stabil)
   Karhutla: aman — titik terdekat 64.2 km barat (Minas, Riau)
-  Udara: AQI 25, Baik, cerah
+  Udara: AQI 24, Baik, cerah
 
 📈 *Pasar:*
-  ▲ VOO (S&P 500): 675.39 (+5.56%)
-  ▲ QQQ (Nasdaq 100): 677.26 (+6.0%)
-  ▲ VEU (World ex-US): 76.36 (+1.53%)
-  💱 USD/SGD: 1.2993
-  💱 USD/IDR: 18.442
-  💱 SGD/IDR: 14.194
+  ▲ VOO (S&P 500): 680.68 (+2.99%)
+  ▲ QQQ (Nasdaq 100): 680.84 (+2.02%)
+  ▲ VEU (World ex-US): 76.85 (+0.07%)
+  💱 USD/SGD: 1.2991
+  💱 USD/IDR: 18.347
+  💱 SGD/IDR: 14.118
 
 📰 *Berita sawit (Palm Pulse):*
 • Malaysian palm oil prices continue to rise on expectations of declining inventories - УкрАгроКонсалт — Google News · Malaysia
