@@ -1,12 +1,12 @@
-📰 *BRIEF PAGI* — 29 Des 2026
+📰 *BRIEF PAGI* — 30 Des 2026
 
 🧠 *Ringkasan:*
-**Keputusan Kebun Hari Ini:**
-• **Panen:** Maksimalkan panen memanfaatkan kenaikan harga TBS Riau (Plasma Rp3.503/kg, Swadaya Rp3.418/kg) serta tren menguatnya harga CPO dunia.
-• **Pemupukan:** Tunda/sesuaikan pemupukan karena cuaca hujan sedang hari ini (12,6 mm, peluang 100%) dan diprakirakan kian lebat hingga 37,7 mm pada 1 Jan 2027.
-• **Pengangkutan:** Bebas kendala banjir (debit stabil 1.437,8 m³/s) dan karhutla aman, namun tingkatkan kewaspadaan pengiriman akibat hembusan angin mencapai 32,4 km/jam dan potensi jalan licin.
+* **Panen & Angkut:** Waspada hujan lokal hari ini (8,8 mm) dan potensi curah hujan tinggi 3 hari ke depan (22–26 mm); pastikan akses evakuasi/angkut TBS aman meski debit sungai normal.
+* **Harga & Pasar:** Harga TBS Riau naik (Plasma Rp3.503/kg, Swadaya Rp3.418/kg) sejalan dengan penguatan CPO 3 hari beruntun akibat kenaikan ekspor dan penurunan stok.
+* **Operasional Kebun:** Perketat pengawasan sortasi di PKS dan antisipasi kenaikan target mandatori biodiesel (B50/B70).
+* **Risiko:** Karhutla aman (titik terdekat 161,8 km).
 
-**Sentimen Pasar:** Positif/Bullish (CPO menguat; ekuitas global hijau: VOO +1,27%, QQQ +0,11%, VEU +1,51%; USD/IDR 18.458).
+Sentimen Pasar: Bullish (didorong kenaikan harga CPO, ekspor, dan penurunan stok).
 
 🌴 *Harga TBS Riau (2026-12-23 s/d 2027-01-12)*
   Plasma: Rp3.503/kg (naik Rp179)
@@ -14,39 +14,41 @@
   Umum: Rp2.408/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Harga CPO dunia dan FCPO di Malaysia terpantau berada dalam tren menguat dan bullish akibat dorongan momentum ekspor serta aksi reli harga berjangka, meskipun sempat mengalami koreksi tipis karena aksi ambil untung.
-• Perkembangan di tingkat domestik Indonesia menunjukkan kenaikan harga TBS petani plasma di Sumatera Utara, desakan aturan harga premium untuk TBS bersertifikat ISPO oleh APKASINDO Riau, serta penegakan
+• Harga CPO menguat selama tiga hari berturut-turut yang didorong oleh peningkatan kinerja ekspor serta perkiraan penurunan persediaan stok minyak sawit.
+• Pemerintah Indonesia menyiapkan revisi kebijakan pungutan ekspor ke Uni Eropa untuk tahun 2027, menyatakan kesiapan menghadapi EUDR, serta berencana menaikkan target mandatori biodiesel hingga B50 dan B70.
+• Isu utama yang dialami pekebun mencakup kenaikan harga TBS plasma, pengawasan ketat terhadap sortasi PKS, serta lambatnya capaian realisasi program Peremajaan Sawit Rakyat (PSR).
+• Hasil investigasi MPOB mengonfirmasi tidak ditemukan bukti kecurangan asal-usul produk pada kargo pencampuran minyak sawit Malaysia dan Indonesia.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 12.6 mm (peluang 100%), 24.3–29.4°C
-  Angin Utara 12.2 km/jam (hembusan 32.4)
+  Hujan lokal sedang, hujan 8.8 mm (peluang 100%), 24.6–29.3°C
+  Angin Utara 14.5 km/jam (hembusan 34.9)
   Prakiraan:
-  2026-12-30: 20.3 mm, 96%
-  2026-12-31: 22.2 mm, 100%
-  2027-01-01: 37.7 mm, 95%
+  2026-12-30: 23.5 mm, 96%
+  2026-12-31: 22.7 mm, 100%
+  2027-01-01: 25.9 mm, 94%
 
 🌊 *Banjir, karhutla & udara:*
   Banjir: Normal (debit 1437.8 m3/s, stabil)
-  Karhutla: aman
-  Udara: AQI 20, Baik, cerah
+  Karhutla: aman — titik terdekat 161.8 km selatan (Hulu Kuantan, Riau)
+  Udara: AQI 26, Baik, cerah
 
 📈 *Pasar:*
-  ▲ VOO (S&P 500): 679.22 (+1.27%)
-  ▲ QQQ (Nasdaq 100): 678.67 (+0.11%)
-  ▲ VEU (World ex-US): 76.52 (+1.51%)
+  ▲ VOO (S&P 500): 676.87 (+0.65%)
+  ▼ QQQ (Nasdaq 100): 674.72 (-0.48%)
+  ▲ VEU (World ex-US): 76.37 (+0.45%)
   💱 USD/SGD: 1.3007
   💱 USD/IDR: 18.458
-  💱 SGD/IDR: 14.192
+  💱 SGD/IDR: 14.195
 
 📰 *Berita sawit (Palm Pulse):*
+• MPOB Tak Temukan Pemalsuan Produk dalam Pencampuran Minyak Sawit Malaysia dan Indonesia — InfoSAWIT
+• Momentum Kebangkitan Industri Hulu Sawit 2027 — InfoSAWIT
+• B50 dan Mandatori PSR, Menimbang Kesiapan Petani Sawit — InfoSAWIT
+• Harga CPO Naik Tiga Hari Beruntun, Ekspor Jadi Katalis - investor.id — Google News · Malaysia (Bahasa)
 • Horas, Harga TBS Sawit Petani Plasma Sumut Periode 23–29 Desember 2026 Naik di Seluruh Kelompok Umur — Sawit Indonesia
-• Malaysia Palm Oil Gains Ground as Export Momentum and Futures Rally Boost Sentiment - ChemAnalyst — Google News · Malaysia
-• Malaysia expects palm oil stocks to fall as imports from Indonesia decline - УкрАгроКонсалт — Google News · Malaysia
-• MPOB finds Malaysia-Indonesia palm oil blending complies with export regulations — Traders Union
-• Kejari Tanjab Barat Sita Rp1,43 Miliar Terkait Dugaan Korupsi Program PSR BPDP - HaiSawit — Google News · Perkebunan (Bahasa)
-• MPOB says blended Malaysian-Indonesian palm oil followed rules, finds no misrepresentation — The Edge Malaysia
-• Palm oil prices continue to rise in Malaysia - УкрАгроКонсалт — Google News · Malaysia
-• MPOB Finds No Evidence Of Product Falsification, Misdeclaration Of Palm Oil Origin - BernamaBiz — Google News · Malaysia
+• Reli Tiga Hari Beruntun, Harga CPO Malaysia Naik ke 4.767 Ringgit per Ton — Sawit Indonesia
+• Stok Minyak Sawit Malaysia Diprediksi Turun Jadi 3,2 Juta Ton pada Awal 2027 — InfoSAWIT
+• Konflik Lahan Sawit di Kapuas Hulu, Masyarakat Adat Desak First Borneo Group Hentikan Pembukaan Lahan — InfoSAWIT
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
