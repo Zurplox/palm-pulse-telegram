@@ -1,53 +1,54 @@
-📰 *BRIEF PAGI* — 31 Des 2026
+📰 *BRIEF PAGI* — 01 Jan 2027
 
 🧠 *Ringkasan:*
-* **Panen & Angkut:** Waspadai potensi hambatan karena curah hujan tinggi (18,9 mm, peluang 100%) dan risiko banjir agak tinggi (debit stabil 1.602,2 m³/s). Pastikan akses jalan angkut tetap terpantau.
-* **Pemupukan:** Tunda aplikasi pupuk terbuka di blok rentan genangan mengingat tingginya curah hujan di kebun Rawang Air Putih.
-* **Harga & Pasar:** Manfaatkan tren kenaikan harga TBS Riau (Swadaya Rp3.689/kg, Plasma Rp3.503/kg) yang didorong pasokan global ketat akibat penurunan produksi Malaysia dan proyeksi positif IEU-CEPA 2027.
+**Keputusan Kebun Hari Ini:**
+* **Panen & Angkut:** Maksimalkan panen dan percepat pengangkutan TBS. Harga TBS Riau naik (Swadaya Rp3.689/kg, Plasma Rp3.503/kg) seiring CPO tembus MYR 4.800/ton, namun amankan sisa angkutan sebelum hujan turun (19,5 mm, peluang 100%).
+* **Pemupukan:** Tunda pemupukan hari ini dan besok akibat tingginya curah hujan (18,9–19,5 mm) agar pupuk tidak terbuang/tercuci.
+* **Operasional Kebun:** Siaga karhutla karena ada titik waspada 42,3 km di Pangkalan Kerinci, meski status banjir kebun saat ini masih normal.
 
-Sentimen Pasar: Bullish (Menguat).
+**Sentimen Pasar:**
+Bullish untuk komoditas sawit (didorong permintaan ekspor & B50), meski pasar saham global melemah (VOO -1,54%, QQQ -2,18%) dan USD/IDR berada di level 18.491.
 
 🌴 *Harga TBS Riau (2026-12-23 s/d 2027-01-12)*
   Plasma: Rp3.503/kg (naik Rp179)
   Swadaya: Rp3.689/kg (naik Rp102)
-  Umum: Rp2.408/kg
 
 🧭 *Ringkasan Palm Pulse:*
-• Harga CPO di pasar berjangka bergerak variatif cenderung menguat, didorong oleh proyeksi penurunan produksi di Malaysia serta prospek pasar jangka panjang yang positif.
-• Pemerintah Indonesia memperkuat kemitraan perusahaan dan pekebun, bersamaan dengan kepastian fasilitas bea masuk 0% ke Uni Eropa melalui IEU-CEPA yang mulai berlaku pada 2027.
-• Penurunan produksi sawit di Malaysia selatan sebesar 23,6% memperketat pasokan global dan memberikan dampak positif pada tren harga TBS di tingkat petani.
-• Produk minyak sawit Indonesia dipastikan masuk ke pasar Uni Eropa dengan fasilitas bea masuk 0% mulai 1 Januari 2027 lewat perjanjian IEU-CEPA.
+• Harga CPO menutup tahun 2026 dengan tren penguatan hingga menembus level MYR 4.800 per ton, didorong oleh sentimen permintaan ekspor yang kuat serta wacana penerapan mandat B50 di Indonesia.
+• Struktur kebijakan industri sawit Indonesia mengalami perubahan besar dengan dialihkannya koordinasi Badan Pengelola Dana Perkebunan (BPDP) ke Kementerian Koordinator Bidang Pangan guna mempercepat peremajaan dan hilirisasi perkebunan rakyat.
+• Negara produsen kelapa sawit melalui CPOPC terus memperjuangkan perlakuan yang adil terkait regulasi EUDR, sementara industri bersiap menghadapi standar mutu baru mengenai ambang batas kontaminan dari Uni Eropa menuju 2027.
+• Koordinasi pengelolaan dana kelapa sawit pada BPDP resmi dialihkan dari Kementerian Koordinator Bidang Perekonomian ke Kementerian Koordinator Bidang Pangan yang dipimpin Zulkifli Hasan, dengan prioritas memperkuat kebun rakyat dan hilirisasi petani.
 
 🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 18.9 mm (peluang 100%), 24.3–28.6°C
-  Angin Utara 9.9 km/jam (hembusan 25.9)
+  Hujan lokal sedang, hujan 19.5 mm (peluang 100%), 24.4–28.4°C
+  Angin Timur Laut 10.5 km/jam (hembusan 23.4)
   Prakiraan:
-  2026-12-31: 26.4 mm, 100%
-  2027-01-01: 13.7 mm, 100%
-  2027-01-02: 7.3 mm, 71%
+  2027-01-02: 18.9 mm, 86%
+  2027-01-03: 4.9 mm, 83%
+  2027-01-04: 6.1 mm, 99%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Agak tinggi (debit 1602.2 m3/s, stabil)
+  Banjir: Normal (debit 1418.1 m3/s, stabil)
   Karhutla: waspada — titik terdekat 42.3 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 31, Baik, cerah
+  Udara: AQI 22, Baik, cerah
 
 📈 *Pasar:*
-  ▲ VOO (S&P 500): 670.86 (+0.14%)
-  ▲ QQQ (Nasdaq 100): 669.63 (+0.07%)
-  ▲ VEU (World ex-US): 75.96 (+0.04%)
-  💱 USD/SGD: 1.301
-  💱 USD/IDR: 18.458
-  💱 SGD/IDR: 14.186
+  ▼ VOO (S&P 500): 665.01 (-1.54%)
+  ▼ QQQ (Nasdaq 100): 662.52 (-2.18%)
+  ▼ VEU (World ex-US): 75.66 (-0.92%)
+  💱 USD/SGD: 1.3037
+  💱 USD/IDR: 18.491
+  💱 SGD/IDR: 14.181
 
 📰 *Berita sawit (Palm Pulse):*
-• Kementan Perkuat Kemitraan Perusahaan dan Pekebun untuk Tingkatkan Produktivitas Perkebunan — InfoSAWIT
-• Mahasiswa UNAIR Kembangkan Gagasan Filter ISPA Berbahan Serat Kelapa Sawit dan Karbon Aktif — InfoSAWIT
-• IEU-CEPA Berlaku 2027, Sawit Indonesia Masuk Uni Eropa dengan Bea Masuk 0% — InfoSAWIT
-• Replanting new business in the palm oil industry — The Star
-• Harga CPO Bergerak Variatif di Tengah Harapan Stok Malaysia Menyusut - investor.id — Google News · Malaysia (Bahasa)
-• CPO Futures End Mostly Higher On DCR Gains, Lower Production Outlook - Bernama — Google News · Market
-• Malaysian palm oil prices rise despite a drop in crude oil prices - УкрАгроКонсалт — Google News · Malaysia
-• Harga CPO Menguat, Harga Kontrak Naik 0,34% untuk Pengiriman Maret 2027 - SWA.co.id — Google News · Malaysia (Bahasa)
+• CPOPC Ministers Call for Level Playing Field on EUDR as Membership Grows — Sawit Indonesia
+• MKH Oil Palm expects resilient FY27 showing amid firm CPO prices — KLSE Screener
+• CPO Futures Ring Out 2026 With Five-day Winning Streak, Welcome 2027 On High Note - Bernama — Google News · Market
+• Koordinasi BPDP beralih ke Kemenko Pangan, kata Zulhas - Elshinta — Google News · Perkebunan (Bahasa)
+• Minyak Sawit Tembus MYR 4.800 per Ton, Sentimen Ekspor dan Mandat B50 Jadi Penopang - kontan.co.id — Google News · Malaysia (Bahasa)
+• Minyak Sawit Tembus MYR 4.800 per Ton, Sentimen Ekspor dan Mandat B50 Jadi Penopang - TradingView — Google News · Malaysia (Bahasa)
+• Palm Oil Prices Rise in Malaysia, 31 Dec 2026 — CMB News
+• Menko Zulhas: Dana Sawit BPDP Dari Kemenkeu Beralih ke Kemenko Pangan — Sawit Indonesia
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
