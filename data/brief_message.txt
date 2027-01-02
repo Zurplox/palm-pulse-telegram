@@ -1,54 +1,54 @@
-📰 *BRIEF PAGI* — 01 Jan 2027
+📰 *BRIEF PAGI* — 02 Jan 2027
 
 🧠 *Ringkasan:*
 **Keputusan Kebun Hari Ini:**
-* **Panen & Angkut:** Maksimalkan panen dan percepat pengangkutan TBS. Harga TBS Riau naik (Swadaya Rp3.689/kg, Plasma Rp3.503/kg) seiring CPO tembus MYR 4.800/ton, namun amankan sisa angkutan sebelum hujan turun (19,5 mm, peluang 100%).
-* **Pemupukan:** Tunda pemupukan hari ini dan besok akibat tingginya curah hujan (18,9–19,5 mm) agar pupuk tidak terbuang/tercuci.
-* **Operasional Kebun:** Siaga karhutla karena ada titik waspada 42,3 km di Pangkalan Kerinci, meski status banjir kebun saat ini masih normal.
+• **Panen & Angkut:** Percepat panen dan pengangkutan TBS untuk memanfaatkan kenaikan harga Riau (Plasma Rp3.503/kg, Swadaya Rp3.689/kg).
+• **Pemupukan:** Atur ulang jadwal pemupukan; manfaatkan cuaca hari ini (hujan ringan 9 mm) sebelum potensi intensitas hujan meningkat tinggi hingga 34,7 mm pada 5 Januari.
+• **Keamanan & Resiko:** Tingkatkan patroli area kebun terkait status karhutla WASPADA (titik api terdekat 42,3 km di Pangkalan Kerinci), meski kondisi debit air banjir masih turun/normal.
 
 **Sentimen Pasar:**
-Bullish untuk komoditas sawit (didorong permintaan ekspor & B50), meski pasar saham global melemah (VOO -1,54%, QQQ -2,18%) dan USD/IDR berada di level 18.491.
+CPO global positif menembus MYR 4.800/ton didorong rencana B50, di tengah pelemahan bursa saham global (S&P 500 -1,54%, Nasdaq -2,18%) dan USD/IDR pada 18.418.
 
 🌴 *Harga TBS Riau (2026-12-23 s/d 2027-01-12)*
   Plasma: Rp3.503/kg (naik Rp179)
   Swadaya: Rp3.689/kg (naik Rp102)
 
 🧭 *Ringkasan Palm Pulse:*
-• Harga CPO menutup tahun 2026 dengan tren penguatan hingga menembus level MYR 4.800 per ton, didorong oleh sentimen permintaan ekspor yang kuat serta wacana penerapan mandat B50 di Indonesia.
-• Struktur kebijakan industri sawit Indonesia mengalami perubahan besar dengan dialihkannya koordinasi Badan Pengelola Dana Perkebunan (BPDP) ke Kementerian Koordinator Bidang Pangan guna mempercepat peremajaan dan hilirisasi perkebunan rakyat.
-• Negara produsen kelapa sawit melalui CPOPC terus memperjuangkan perlakuan yang adil terkait regulasi EUDR, sementara industri bersiap menghadapi standar mutu baru mengenai ambang batas kontaminan dari Uni Eropa menuju 2027.
-• Koordinasi pengelolaan dana kelapa sawit pada BPDP resmi dialihkan dari Kementerian Koordinator Bidang Perekonomian ke Kementerian Koordinator Bidang Pangan yang dipimpin Zulkifli Hasan, dengan prioritas memperkuat kebun rakyat dan hilirisasi petani.
+• Harga CPO global dan kontrak berjangka menutup periode dengan tren positif hingga menembus level MYR 4.800 per ton, didorong oleh sentimen penguatan ekspor dan rencana mandat B50 di Indonesia.
+• Penguatan harga di pasar acuan berdampak langsung pada kenaikan penetapan harga TBS di berbagai sentra perkebunan di Indonesia, seperti di Sumatera Utara dan Kalimantan Timur.
+• Pemerintah Indonesia melakukan restrukturisasi tata kelola dana perkebunan di bawah Kemenko Pangan melalui Perpres 125 Tahun 2026, sementara aliansi produsen CPOPC terus memperjuangkan perlakuan yang adil terkait aturan EUDR.
+• Tata kelola dana perkebunan sawit resmi dialihkan ke bawah koordinasi Menko Pangan melalui Perpres 125 Tahun 2026 demi mempercepat swasembada, didukung penertiban tata kelola data ekspor melalui portal pendaftaran terpadu.
 
-🌧️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
-  Hujan lokal sedang, hujan 19.5 mm (peluang 100%), 24.4–28.4°C
-  Angin Timur Laut 10.5 km/jam (hembusan 23.4)
+🌦️ *Cuaca kebun — Kebun Sawit (Rawang Air Putih)*
+  Hujan lokal ringan, hujan 9 mm (peluang 71%), 24.5–30.6°C
+  Angin Timur Laut 11.7 km/jam (hembusan 28.8)
   Prakiraan:
-  2027-01-02: 18.9 mm, 86%
-  2027-01-03: 4.9 mm, 83%
-  2027-01-04: 6.1 mm, 99%
+  2027-01-03: 20.7 mm, 78%
+  2027-01-04: 11.8 mm, 77%
+  2027-01-05: 34.7 mm, 99%
 
 🌊 *Banjir, karhutla & udara:*
-  Banjir: Normal (debit 1418.1 m3/s, stabil)
+  Banjir: Normal (debit 1260.8 m3/s, turun)
   Karhutla: waspada — titik terdekat 42.3 km selatan (Pangkalan Kerinci, Riau)
-  Udara: AQI 22, Baik, cerah
+  Udara: AQI 43, Baik, cerah
 
 📈 *Pasar:*
   ▼ VOO (S&P 500): 665.01 (-1.54%)
   ▼ QQQ (Nasdaq 100): 662.52 (-2.18%)
   ▼ VEU (World ex-US): 75.66 (-0.92%)
-  💱 USD/SGD: 1.3037
-  💱 USD/IDR: 18.491
-  💱 SGD/IDR: 14.181
+  💱 USD/SGD: 1.3041
+  💱 USD/IDR: 18.418
+  💱 SGD/IDR: 14.127
 
 📰 *Berita sawit (Palm Pulse):*
-• CPOPC Ministers Call for Level Playing Field on EUDR as Membership Grows — Sawit Indonesia
-• MKH Oil Palm expects resilient FY27 showing amid firm CPO prices — KLSE Screener
-• CPO Futures Ring Out 2026 With Five-day Winning Streak, Welcome 2027 On High Note - Bernama — Google News · Market
-• Koordinasi BPDP beralih ke Kemenko Pangan, kata Zulhas - Elshinta — Google News · Perkebunan (Bahasa)
-• Minyak Sawit Tembus MYR 4.800 per Ton, Sentimen Ekspor dan Mandat B50 Jadi Penopang - kontan.co.id — Google News · Malaysia (Bahasa)
-• Minyak Sawit Tembus MYR 4.800 per Ton, Sentimen Ekspor dan Mandat B50 Jadi Penopang - TradingView — Google News · Malaysia (Bahasa)
-• Palm Oil Prices Rise in Malaysia, 31 Dec 2026 — CMB News
-• Menko Zulhas: Dana Sawit BPDP Dari Kemenkeu Beralih ke Kemenko Pangan — Sawit Indonesia
+• Harga TBS Sawit Sumut Periode 30 Desember 2026–5 Januari 2027 Naik, Umur 21 Tahun Jadi Rp3.825,71 per Kg — InfoSAWIT
+• Harga TBS Sawit Kaltim Periode II Desember 2026 Naik Rp80,84 per Kg, Umur 10–20 Tahun Jadi Rp3.392 per Kg — InfoSAWIT
+• Indonesia-Romania Trade Up 152%, Palm Oil Seen As Potential — Jakarta Globe
+• Kemitraan Sawit Harus Jamin Keadilan Bagi Petani dan Perusahaan — Sawit Indonesia
+• Kejar Swasembada, Dana Sawit-Kelapa Kini di Bawah Kemenko Pangan — CNN Indonesia
+• Bukan Sekadar PSR, APKASINDO Kawal Petani Kampar hingga Mendapatkan Bantuan Sarpras BPDP - sawitsetara.co — Google News · Perkebunan (Bahasa)
+• Penertiban Kawasan Hutan: Ketika HGU dan Hak Masyarakat Dipertaruhkan (Bagian II) — InfoSAWIT
+• DSI Perkuat Tata Kelola Ekspor Sawit, Pendaftaran Portal Jadi Fokus Perubahan — InfoSAWIT
 
 Palm Pulse: https://zurplox.github.io/palm-pulse/
 Cuaca kebun: https://zurplox.github.io/kebun-sawit-cuaca/
